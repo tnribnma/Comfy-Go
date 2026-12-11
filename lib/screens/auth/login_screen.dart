@@ -54,9 +54,9 @@ class _LoginScreenState extends State<LoginScreen> {
       builder: (dialogContext) => AlertDialog(
         title: const Text('Password reset'),
         content: const Text(
-          'Accounts in ComfyGo are stored on this device. If you\'ve forgotten '
-          'your password, create a new account with a different email — your '
-          'trips stay tied to the original account.',
+          'Password reset emails aren\'t set up yet. If you\'re already signed '
+          'in, you can change your password from Profile → Change password. '
+          'Otherwise, create a new account with a different email.',
         ),
         actions: [
           TextButton(
@@ -159,7 +159,7 @@ class _LoginScreenState extends State<LoginScreen> {
       ],
       footer: Center(
         child: Text(
-          'Your trips are saved on this device.',
+          'Your trips sync to your ComfyGo account.',
           style: theme.textTheme.bodySmall?.copyWith(height: 1.4),
         ),
       ),

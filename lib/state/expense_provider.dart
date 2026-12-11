@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import '../data/models/expense.dart';
+import '../data/services/api_client.dart';
 import '../data/services/expense_repository.dart';
 
 class ExpenseProvider extends ChangeNotifier {
@@ -10,8 +11,10 @@ class ExpenseProvider extends ChangeNotifier {
   List<Expense> _expenses = [];
   String? _email;
   bool _loading = false;
+  String? _error;
 
   bool get loading => _loading;
+  String? get error => _error;
   String? get userEmail => _email;
 
   List<Expense> get expenses => [..._expenses];
@@ -30,43 +33,68 @@ class ExpenseProvider extends ChangeNotifier {
     if (email == null) {
       _expenses = [];
       _loading = false;
+      _error = null;
       notifyListeners();
       return;
     }
 
+    await refresh();
+  }
+
+  Future<void> refresh() async {
+    if (_email == null) return;
+
     _loading = true;
     notifyListeners();
-    final loaded = await _repository.load(email);
-    if (_email != email) return;
-    _expenses = loaded;
-    _loading = false;
-    notifyListeners();
+    try {
+      _expenses = await _repository.load();
+      _error = null;
+    } on ApiException catch (error) {
+      _error = error.message;
+    } finally {
+      _loading = false;
+      notifyListeners();
+    }
   }
 
-  Future<void> addExpense(Expense expense) async {
-    _expenses = [..._expenses, expense];
-    notifyListeners();
-    await _persist();
+  Future<bool> addExpense(Expense expense) async {
+    return _mutate(() async {
+      final created = await _repository.create(expense);
+      _expenses = [..._expenses, created];
+    });
   }
 
-  Future<void> updateExpense(Expense expense) async {
-    _expenses = [
-      for (final existing in _expenses)
-        if (existing.id == expense.id) expense else existing,
-    ];
-    notifyListeners();
-    await _persist();
+  Future<bool> updateExpense(Expense expense) async {
+    return _mutate(() async {
+      final updated = await _repository.update(expense);
+      _expenses = [
+        for (final existing in _expenses)
+          if (existing.id == updated.id) updated else existing,
+      ];
+    });
   }
 
-  Future<void> deleteExpense(String id) async {
-    _expenses = _expenses.where((e) => e.id != id).toList();
-    notifyListeners();
-    await _persist();
+  Future<bool> deleteExpense(String id) async {
+    return _mutate(() async {
+      await _repository.delete(id);
+      _expenses = _expenses.where((e) => e.id != id).toList();
+    });
   }
 
-  Future<void> _persist() async {
-    final email = _email;
-    if (email == null) return;
-    await _repository.save(email, _expenses);
+  Future<bool> _mutate(Future<void> Function() action) async {
+    _error = null;
+    try {
+      await action();
+      notifyListeners();
+      return true;
+    } on ApiException catch (error) {
+      _error = error.message;
+      notifyListeners();
+      return false;
+    } catch (_) {
+      _error = 'Something went wrong. Please try again.';
+      notifyListeners();
+      return false;
+    }
   }
 }

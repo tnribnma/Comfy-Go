@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../core/assets/destination_photos.dart';
 import '../core/routes/app_routes.dart';
 import '../core/theme/app_colors.dart';
 import '../core/theme/app_spacing.dart';
@@ -68,6 +69,29 @@ class _SplashScreenState extends State<SplashScreen>
         ),
         child: Stack(
           children: [
+            const Positioned.fill(
+              child: DestinationPhoto(
+                photo: 'sundarbans',
+                colors: [AppColors.brandDeep, AppColors.brand],
+                alignment: Alignment(0, -0.2),
+              ),
+            ),
+            Positioned.fill(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [
+                      AppColors.brandDeep.withValues(alpha: 0.62),
+                      Colors.black.withValues(alpha: 0.18),
+                      AppColors.brandDeep.withValues(alpha: 0.78),
+                    ],
+                    stops: const [0, 0.45, 1],
+                  ),
+                ),
+              ),
+            ),
             Positioned(top: -70, right: -70, child: _glowCircle(260, 0.07)),
             Positioned(bottom: -90, left: -80, child: _glowCircle(300, 0.05)),
             SafeArea(

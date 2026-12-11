@@ -10,7 +10,7 @@ Future<void> confirmAndSignOut(BuildContext context) async {
     context,
     title: 'Sign out?',
     message:
-        'Your trips stay saved on this device. You can sign back in anytime.',
+        'Your trips stay safe on your account. You can sign back in anytime.',
     confirmLabel: 'Sign out',
     destructive: true,
   );

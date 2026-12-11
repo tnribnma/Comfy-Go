@@ -83,6 +83,20 @@ class Validators {
     return null;
   }
 
+  static String? journalTitle(String? value) {
+    final text = value?.trim() ?? '';
+    if (text.isEmpty) return 'Give this entry a title';
+    if (text.length > 80) return 'Keep it under 80 characters';
+    return null;
+  }
+
+  static String? journalBody(String? value) {
+    if (value != null && value.length > 4000) {
+      return 'Keep journal entries under 4000 characters';
+    }
+    return null;
+  }
+
   static String? expenseTitle(String? value) {
     final text = value?.trim() ?? '';
     if (text.isEmpty) return 'What was this expense for?';

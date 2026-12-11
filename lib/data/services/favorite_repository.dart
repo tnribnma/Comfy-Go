@@ -1,29 +1,30 @@
-import 'dart:convert';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'api_client.dart';
 
 class FavoriteRepository {
-  FavoriteRepository(this._prefs);
+  FavoriteRepository(this._api);
 
-  final SharedPreferences _prefs;
+  final ApiClient _api;
 
-  static const String _keyPrefix = 'comfygo.favorites.';
-
-  String _keyFor(String email) => '$_keyPrefix${email.trim().toLowerCase()}';
-
-  Future<Set<String>> load(String email) async {
-    final raw = _prefs.getString(_keyFor(email));
-    if (raw == null || raw.isEmpty) return <String>{};
-
-    try {
-      final decoded = jsonDecode(raw);
-      if (decoded is! List) return <String>{};
-      return decoded.whereType<String>().toSet();
-    } on FormatException {
-      return <String>{};
-    }
+  Future<Set<String>> load() async {
+    final json = await _api.get('/api/favorites');
+    return _readIds(json);
   }
 
-  Future<void> save(String email, Set<String> ids) async {
-    await _prefs.setString(_keyFor(email), jsonEncode(ids.toList()));
+  Future<Set<String>> add(String destinationId) async {
+    final json = await _api.put('/api/favorites/$destinationId');
+    return _readIds(json);
+  }
+
+  Future<Set<String>> remove(String destinationId) async {
+    final json = await _api.delete('/api/favorites/$destinationId');
+    return _readIds(json);
+  }
+
+  Set<String> _readIds(dynamic json) {
+    if (json is Map<String, dynamic>) {
+      final ids = json['destinationIds'];
+      if (ids is List) return ids.whereType<String>().toSet();
+    }
+    return <String>{};
   }
 }

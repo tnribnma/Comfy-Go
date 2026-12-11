@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/assets/destination_photos.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/utils/feedback.dart';
 import '../../core/utils/formatters.dart';
@@ -9,6 +10,7 @@ import 'package:provider/provider.dart';
 import '../../core/routes/app_routes.dart';
 import '../../state/expense_provider.dart';
 import '../../state/trip_provider.dart';
+import '../../widgets/app_button.dart';
 import '../../widgets/app_surface.dart';
 import '../../widgets/empty_state.dart';
 import '../../widgets/section_header.dart';
@@ -30,17 +32,204 @@ class TripDetailsScreen extends StatelessWidget {
       context,
       title: 'Delete this trip?',
       message:
-          '"${trip.title}" and its itinerary will be removed from this device. '
-          'This can\'t be undone.',
+          '"${trip.title}" and its itinerary will be removed from your '
+          'account. This can\'t be undone.',
       confirmLabel: 'Delete',
       destructive: true,
     );
     if (!confirmed || !context.mounted) return;
 
-    await context.read<TripProvider>().deleteTrip(trip.id);
+    final provider = context.read<TripProvider>();
+    final deleted = await provider.deleteTrip(trip.id);
     if (!context.mounted) return;
+
+    if (!deleted) {
+      showAppSnackBar(
+        context,
+        provider.error ?? 'Could not delete this trip. Please try again.',
+        isError: true,
+      );
+      return;
+    }
+
     showAppSnackBar(context, 'Trip deleted');
     Navigator.of(context).pop();
+  }
+
+  Future<void> _generateItinerary(BuildContext context) async {
+    final provider = context.read<TripProvider>();
+    final generated = await provider.generateItinerary(tripId);
+    if (!context.mounted) return;
+
+    showAppSnackBar(
+      context,
+      generated
+          ? 'Itinerary ready — customise it as you like'
+          : provider.error ?? 'Could not generate an itinerary.',
+      isError: !generated,
+    );
+  }
+
+  Future<void> _setStatus(
+    BuildContext context,
+    Trip trip,
+    String status,
+  ) async {
+    if (status == TripStatus.completed) {
+      final confirmed = await showConfirmDialog(
+        context,
+        title: 'Complete this trip?',
+        message:
+            'Your itinerary, budget and checklist stay saved with the trip.',
+        confirmLabel: 'Complete trip',
+      );
+      if (!confirmed || !context.mounted) return;
+    }
+
+    final provider = context.read<TripProvider>();
+    final updated = await provider.setStatus(trip.id, status);
+    if (!context.mounted) return;
+
+    showAppSnackBar(
+      context,
+      updated
+          ? (status == TripStatus.travelling
+                ? 'Trip started — enjoy the journey'
+                : 'Trip completed')
+          : provider.error ?? 'Could not update this trip.',
+      isError: !updated,
+    );
+  }
+
+  Future<void> _addChecklistItem(BuildContext context, Trip trip) async {
+    final controller = TextEditingController();
+    final title = await showDialog<String>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Add to checklist'),
+        content: TextField(
+          controller: controller,
+          autofocus: true,
+          textCapitalization: TextCapitalization.sentences,
+          decoration: const InputDecoration(
+            hintText: 'Passport, adapter, sunscreen…',
+          ),
+          onSubmitted: (value) => Navigator.of(dialogContext).pop(value),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(),
+            child: const Text('Cancel'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(dialogContext).pop(controller.text),
+            child: const Text('Add'),
+          ),
+        ],
+      ),
+    );
+    controller.dispose();
+
+    final trimmed = title?.trim() ?? '';
+    if (trimmed.isEmpty || !context.mounted) return;
+
+    final item = ChecklistItem(
+      id: DateTime.now().microsecondsSinceEpoch.toString(),
+      title: trimmed,
+    );
+    final provider = context.read<TripProvider>();
+    final saved = await provider.updateChecklist(trip.id, [
+      ...trip.checklist,
+      item,
+    ]);
+    if (!context.mounted) return;
+
+    if (!saved) {
+      showAppSnackBar(
+        context,
+        provider.error ?? 'Could not add that item.',
+        isError: true,
+      );
+    }
+  }
+
+  Future<void> _toggleChecklistItem(
+    BuildContext context,
+    Trip trip,
+    ChecklistItem item,
+  ) async {
+    final provider = context.read<TripProvider>();
+    final saved = await provider.updateChecklist(trip.id, [
+      for (final existing in trip.checklist)
+        if (existing.id == item.id)
+          existing.copyWith(done: !existing.done)
+        else
+          existing,
+    ]);
+    if (!context.mounted || saved) return;
+
+    showAppSnackBar(
+      context,
+      provider.error ?? 'Could not update the checklist.',
+      isError: true,
+    );
+  }
+
+  Future<void> _removeChecklistItem(
+    BuildContext context,
+    Trip trip,
+    ChecklistItem item,
+  ) async {
+    final provider = context.read<TripProvider>();
+    final saved = await provider.updateChecklist(
+      trip.id,
+      trip.checklist.where((existing) => existing.id != item.id).toList(),
+    );
+    if (!context.mounted || saved) return;
+
+    showAppSnackBar(
+      context,
+      provider.error ?? 'Could not remove that item.',
+      isError: true,
+    );
+  }
+
+  void _openJournalForm(
+    BuildContext context,
+    Trip trip, {
+    JournalEntry? entry,
+  }) {
+    Navigator.of(context).pushNamed(
+      AppRoutes.journalEntry,
+      arguments: JournalEntryArgs(tripId: trip.id, entry: entry),
+    );
+  }
+
+  Future<void> _deleteJournalEntry(
+    BuildContext context,
+    Trip trip,
+    JournalEntry entry,
+  ) async {
+    final confirmed = await showConfirmDialog(
+      context,
+      title: 'Delete this entry?',
+      message: '"${entry.title}" will be removed from your travel journal.',
+      confirmLabel: 'Delete',
+      destructive: true,
+    );
+    if (!confirmed || !context.mounted) return;
+
+    final provider = context.read<TripProvider>();
+    final removed = await provider.deleteJournalEntry(trip.id, entry.id);
+    if (!context.mounted) return;
+
+    showAppSnackBar(
+      context,
+      removed
+          ? 'Journal entry deleted'
+          : provider.error ?? 'Could not delete that entry.',
+      isError: !removed,
+    );
   }
 
   Future<void> _deleteActivity(BuildContext context, Activity activity) async {
@@ -53,9 +242,34 @@ class TripDetailsScreen extends StatelessWidget {
     );
     if (!confirmed || !context.mounted) return;
 
-    await context.read<TripProvider>().deleteActivity(tripId, activity.id);
+    final provider = context.read<TripProvider>();
+    final removed = await provider.deleteActivity(tripId, activity.id);
     if (!context.mounted) return;
-    showAppSnackBar(context, 'Activity removed');
+
+    showAppSnackBar(
+      context,
+      removed
+          ? 'Activity removed'
+          : provider.error ?? 'Could not remove this activity.',
+      isError: !removed,
+    );
+  }
+
+  Future<void> _deleteExpense(
+    BuildContext context,
+    ExpenseProvider provider,
+    String expenseId,
+  ) async {
+    final removed = await provider.deleteExpense(expenseId);
+    if (!context.mounted) return;
+
+    showAppSnackBar(
+      context,
+      removed
+          ? 'Expense removed'
+          : provider.error ?? 'Could not remove this expense.',
+      isError: !removed,
+    );
   }
 
   @override
@@ -178,23 +392,9 @@ class TripDetailsScreen extends StatelessWidget {
               background: Stack(
                 fit: StackFit.expand,
                 children: [
-                  DecoratedBox(
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        begin: Alignment.topLeft,
-                        end: Alignment.bottomRight,
-                        colors: gradient,
-                      ),
-                    ),
-                  ),
-                  Positioned(
-                    right: -20,
-                    bottom: 20,
-                    child: Icon(
-                      Icons.flight_takeoff_rounded,
-                      size: 170,
-                      color: Colors.white.withValues(alpha: 0.14),
-                    ),
+                  DestinationPhoto(
+                    photo: trip.destinationId,
+                    colors: gradient,
                   ),
                   Positioned.fill(
                     child: DecoratedBox(
@@ -203,11 +403,11 @@ class TripDetailsScreen extends StatelessWidget {
                           begin: Alignment.topCenter,
                           end: Alignment.bottomCenter,
                           colors: [
-                            Colors.black.withValues(alpha: 0.2),
+                            Colors.black.withValues(alpha: 0.3),
                             Colors.transparent,
-                            Colors.black.withValues(alpha: 0.55),
+                            Colors.black.withValues(alpha: 0.62),
                           ],
-                          stops: const [0, 0.4, 1],
+                          stops: const [0, 0.42, 1],
                         ),
                       ),
                     ),
@@ -229,7 +429,11 @@ class TripDetailsScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(AppRadius.pill),
                           ),
                           child: Text(
-                            trip.isOngoing
+                            trip.isCompleted
+                                ? 'Completed'
+                                : trip.isTravelling
+                                ? 'Travelling now'
+                                : trip.isOngoing
                                 ? 'Happening now'
                                 : Formatters.countdown(trip.startDate),
                             style: const TextStyle(
@@ -301,6 +505,27 @@ class TripDetailsScreen extends StatelessWidget {
                     ),
                   ],
                 ),
+                if (!trip.isCompleted) ...[
+                  const SizedBox(height: AppSpacing.lg),
+                  AppButton(
+                    label: trip.isTravelling
+                        ? 'Complete trip'
+                        : 'Start travelling',
+                    icon: trip.isTravelling
+                        ? Icons.flag_outlined
+                        : Icons.flight_takeoff_rounded,
+                    variant: trip.isTravelling
+                        ? AppButtonVariant.secondary
+                        : AppButtonVariant.primary,
+                    onPressed: () => _setStatus(
+                      context,
+                      trip,
+                      trip.isTravelling
+                          ? TripStatus.completed
+                          : TripStatus.travelling,
+                    ),
+                  ),
+                ],
                 if (trip.notes.isNotEmpty) ...[
                   const SizedBox(height: AppSpacing.lg),
                   AppSurface(
@@ -342,15 +567,40 @@ class TripDetailsScreen extends StatelessWidget {
                 const SizedBox(height: AppSpacing.md),
                 if (trip.activities.isEmpty)
                   AppSurface(
-                    child: EmptyState(
-                      compact: true,
-                      icon: Icons.map_outlined,
-                      title: 'Your days are wide open',
-                      message:
-                          'Add a few plans — a hike, a museum, a good '
-                          'dinner — and we\'ll lay them out by day.',
-                      actionLabel: 'Add activity',
-                      onAction: () => _openActivityForm(context),
+                    child: Column(
+                      children: [
+                        const EmptyState(
+                          compact: true,
+                          icon: Icons.auto_awesome_outlined,
+                          title: 'Your days are wide open',
+                          message:
+                              'Generate a day-by-day plan from this '
+                              'destination\'s highlights, then make it yours.',
+                        ),
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(
+                            AppSpacing.lg,
+                            0,
+                            AppSpacing.lg,
+                            AppSpacing.lg,
+                          ),
+                          child: Column(
+                            children: [
+                              AppButton(
+                                label: 'Generate itinerary',
+                                icon: Icons.auto_awesome_rounded,
+                                onPressed: () => _generateItinerary(context),
+                              ),
+                              const SizedBox(height: AppSpacing.xs),
+                              AppButton(
+                                label: 'Add activity manually',
+                                variant: AppButtonVariant.ghost,
+                                onPressed: () => _openActivityForm(context),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
                     ),
                   )
                 else
@@ -399,7 +649,7 @@ class TripDetailsScreen extends StatelessWidget {
                   ],
                 const SizedBox(height: AppSpacing.xxl),
                 SectionHeader(
-                  title: 'Expenses',
+                  title: 'Budget & expenses',
                   actionLabel: 'Add',
                   onAction: () => Navigator.of(context).pushNamed(
                     AppRoutes.expenseForm,
@@ -507,7 +757,11 @@ class TripDetailsScreen extends StatelessWidget {
                                         ),
                                       );
                                     } else if (value == 'delete') {
-                                      expenseProvider.deleteExpense(expense.id);
+                                      _deleteExpense(
+                                        context,
+                                        expenseProvider,
+                                        expense.id,
+                                      );
                                     }
                                   },
                                   itemBuilder: (_) => [
@@ -532,8 +786,224 @@ class TripDetailsScreen extends StatelessWidget {
                     ],
                   ),
                 ),
+                const SizedBox(height: AppSpacing.xxl),
+                SectionHeader(
+                  title: 'Checklist',
+                  actionLabel: 'Add',
+                  onAction: () => _addChecklistItem(context, trip),
+                ),
+                const SizedBox(height: AppSpacing.md),
+                AppSurface(
+                  padding: const EdgeInsets.all(AppSpacing.lg),
+                  child: trip.checklist.isEmpty
+                      ? Row(
+                          children: [
+                            Icon(
+                              Icons.checklist_rounded,
+                              size: 18,
+                              color: scheme.primary,
+                            ),
+                            const SizedBox(width: AppSpacing.sm),
+                            Expanded(
+                              child: Text(
+                                'Nothing on the list yet. Add the '
+                                'essentials before you go.',
+                                style: theme.textTheme.bodySmall,
+                              ),
+                            ),
+                          ],
+                        )
+                      : Column(
+                          children: [
+                            for (final item in trip.checklist)
+                              Padding(
+                                padding: const EdgeInsets.only(
+                                  bottom: AppSpacing.xs,
+                                ),
+                                child: Row(
+                                  children: [
+                                    SizedBox(
+                                      width: 34,
+                                      height: 34,
+                                      child: Checkbox(
+                                        value: item.done,
+                                        onChanged: (_) => _toggleChecklistItem(
+                                          context,
+                                          trip,
+                                          item,
+                                        ),
+                                      ),
+                                    ),
+                                    const SizedBox(width: AppSpacing.sm),
+                                    Expanded(
+                                      child: Text(
+                                        item.title,
+                                        style: theme.textTheme.bodyMedium
+                                            ?.copyWith(
+                                              color: item.done
+                                                  ? scheme.onSurfaceVariant
+                                                  : null,
+                                              decoration: item.done
+                                                  ? TextDecoration.lineThrough
+                                                  : null,
+                                            ),
+                                      ),
+                                    ),
+                                    IconButton(
+                                      tooltip: 'Remove item',
+                                      onPressed: () => _removeChecklistItem(
+                                        context,
+                                        trip,
+                                        item,
+                                      ),
+                                      icon: Icon(
+                                        Icons.close_rounded,
+                                        size: 17,
+                                        color: scheme.onSurfaceVariant,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                          ],
+                        ),
+                ),
+                const SizedBox(height: AppSpacing.xxl),
+                SectionHeader(
+                  title: 'Travel journal',
+                  actionLabel: 'Add',
+                  onAction: () => _openJournalForm(context, trip),
+                ),
+                const SizedBox(height: AppSpacing.md),
+                if (trip.journal.isEmpty)
+                  AppSurface(
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Icon(
+                          Icons.auto_stories_outlined,
+                          size: 18,
+                          color: scheme.primary,
+                        ),
+                        const SizedBox(width: AppSpacing.sm),
+                        Expanded(
+                          child: Text(
+                            'No entries yet. Write down the moments, meals '
+                            'and detours you want to remember.',
+                            style: theme.textTheme.bodySmall,
+                          ),
+                        ),
+                      ],
+                    ),
+                  )
+                else
+                  for (final entry in trip.sortedJournal)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                      child: _JournalTile(
+                        entry: entry,
+                        onEdit: () =>
+                            _openJournalForm(context, trip, entry: entry),
+                        onDelete: () =>
+                            _deleteJournalEntry(context, trip, entry),
+                      ),
+                    ),
               ],
             ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _JournalTile extends StatelessWidget {
+  const _JournalTile({
+    required this.entry,
+    required this.onEdit,
+    required this.onDelete,
+  });
+
+  final JournalEntry entry;
+  final VoidCallback onEdit;
+  final VoidCallback onDelete;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+
+    return AppSurface(
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.lg,
+        AppSpacing.md,
+        AppSpacing.xs,
+        AppSpacing.md,
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: 38,
+            height: 38,
+            decoration: BoxDecoration(
+              color: scheme.primaryContainer,
+              borderRadius: BorderRadius.circular(AppRadius.sm),
+            ),
+            child: Icon(
+              Icons.auto_stories_outlined,
+              size: 18,
+              color: scheme.onPrimaryContainer,
+            ),
+          ),
+          const SizedBox(width: AppSpacing.md),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  Formatters.fullDate(entry.date),
+                  style: theme.textTheme.labelSmall?.copyWith(
+                    color: scheme.primary,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                const SizedBox(height: 3),
+                Text(entry.title, style: theme.textTheme.titleSmall),
+                if (entry.body.isNotEmpty) ...[
+                  const SizedBox(height: 4),
+                  Text(
+                    entry.body,
+                    maxLines: 6,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: scheme.onSurfaceVariant,
+                      height: 1.5,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+          PopupMenuButton<String>(
+            tooltip: 'Journal entry options',
+            icon: Icon(
+              Icons.more_vert_rounded,
+              size: 18,
+              color: scheme.onSurfaceVariant,
+            ),
+            position: PopupMenuPosition.under,
+            onSelected: (value) {
+              if (value == 'edit') onEdit();
+              if (value == 'delete') onDelete();
+            },
+            itemBuilder: (_) => [
+              const PopupMenuItem(value: 'edit', child: Text('Edit entry')),
+              PopupMenuItem(
+                value: 'delete',
+                child: Text('Delete', style: TextStyle(color: scheme.error)),
+              ),
+            ],
           ),
         ],
       ),

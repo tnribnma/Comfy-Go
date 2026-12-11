@@ -62,6 +62,15 @@ class Formatters {
 
   static String money(double amount) => '\$${amount.toStringAsFixed(2)}';
 
+  static final NumberFormat _taka = NumberFormat.currency(
+    locale: 'en_US',
+    symbol: 'Tk ',
+    decimalDigits: 0,
+  );
+
+  /// Bangladeshi taka, rounded to the nearest whole taka.
+  static String taka(double amount) => _taka.format(amount);
+
   static String firstName(String name) {
     final trimmed = name.trim();
     if (trimmed.isEmpty) return 'Traveler';

@@ -37,16 +37,21 @@ class _TripsScreenState extends State<TripsScreen> {
       context,
       title: 'Delete this trip?',
       message:
-          '"${trip.title}" and its itinerary will be removed from this device. '
-          'This can\'t be undone.',
+          '"${trip.title}" and its itinerary will be removed from your '
+          'account. This can\'t be undone.',
       confirmLabel: 'Delete',
       destructive: true,
     );
     if (!confirmed || !mounted) return;
 
-    await context.read<TripProvider>().deleteTrip(trip.id);
+    final provider = context.read<TripProvider>();
+    final deleted = await provider.deleteTrip(trip.id);
     if (!mounted) return;
-    showAppSnackBar(context, 'Trip deleted');
+    showAppSnackBar(
+      context,
+      deleted ? 'Trip deleted' : provider.error ?? 'Could not delete the trip.',
+      isError: !deleted,
+    );
   }
 
   @override
@@ -123,8 +128,18 @@ class _TripsScreenState extends State<TripsScreen> {
           ),
           const SizedBox(height: AppSpacing.lg),
           Expanded(
-            child: trips.loading
+            child: trips.loading && trips.isEmpty
                 ? const Center(child: CircularProgressIndicator())
+                : trips.error != null && trips.isEmpty
+                ? SingleChildScrollView(
+                    child: EmptyState(
+                      icon: Icons.cloud_off_rounded,
+                      title: 'Your trips are out of reach',
+                      message: trips.error!,
+                      actionLabel: 'Try again',
+                      onAction: trips.refresh,
+                    ),
+                  )
                 : visible.isEmpty
                 ? SingleChildScrollView(
                     child: EmptyState(

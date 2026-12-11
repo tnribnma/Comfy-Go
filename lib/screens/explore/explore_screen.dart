@@ -38,6 +38,26 @@ class ExploreScreen extends StatelessWidget {
     final destinations = context.watch<DestinationProvider>();
     final results = destinations.results;
 
+    if (destinations.loading && destinations.all.isEmpty) {
+      return const SafeArea(
+        bottom: false,
+        child: Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    if (destinations.error != null && destinations.all.isEmpty) {
+      return SafeArea(
+        bottom: false,
+        child: EmptyState(
+          icon: Icons.cloud_off_rounded,
+          title: 'Destinations are out of reach',
+          message: destinations.error!,
+          actionLabel: 'Try again',
+          onAction: destinations.retry,
+        ),
+      );
+    }
+
     return SafeArea(
       bottom: false,
       child: SingleChildScrollView(
@@ -100,13 +120,52 @@ class ExploreScreen extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: AppSpacing.page),
               child: AppSearchField(
-                hint: 'Where would you like to go?',
+                hint: 'Search a spot, dish or division',
                 onTap: () =>
                     Navigator.of(context)
                         .pushNamed(AppRoutes.destinationSearch),
               ),
             ),
             const SizedBox(height: AppSpacing.xl),
+            Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.page,
+              ),
+              child: Text(
+                'Choose a division',
+                style: theme.textTheme.titleSmall,
+              ),
+            ),
+            const SizedBox(height: AppSpacing.sm),
+            SizedBox(
+              height: 38,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.page,
+                ),
+                itemCount: destinations.divisions.length,
+                separatorBuilder: (_, _) => const SizedBox(width: 8),
+                itemBuilder: (context, index) {
+                  final division = destinations.divisions[index];
+                  final selected = destinations.division == division;
+                  return ChoiceChip(
+                    label: Text(
+                      division == 'All' ? 'All Bangladesh' : division,
+                    ),
+                    selected: selected,
+                    onSelected: (_) => destinations.setDivision(division),
+                    labelStyle: theme.textTheme.labelMedium?.copyWith(
+                      color: selected
+                          ? scheme.onPrimaryContainer
+                          : scheme.onSurfaceVariant,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  );
+                },
+              ),
+            ),
+            const SizedBox(height: AppSpacing.lg),
             SizedBox(
               height: 38,
               child: ListView.separated(
@@ -134,9 +193,13 @@ class ExploreScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: AppSpacing.xxl),
-            const SectionHeader(
-              title: 'Popular right now',
-              padding: EdgeInsets.symmetric(horizontal: AppSpacing.page),
+            SectionHeader(
+              title: destinations.division == 'All'
+                  ? 'Popular right now'
+                  : 'Famous in ${destinations.division}',
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.page,
+              ),
             ),
             const SizedBox(height: AppSpacing.md),
             SizedBox(
@@ -160,7 +223,9 @@ class ExploreScreen extends StatelessWidget {
             ),
             const SizedBox(height: AppSpacing.xxl),
             SectionHeader(
-              title: 'All destinations',
+              title: destinations.division == 'All'
+                  ? 'All places'
+                  : 'Places in ${destinations.division} division',
               padding: const EdgeInsets.symmetric(horizontal: AppSpacing.page),
               actionLabel: destinations.hasFilters ? 'Clear' : 'See all',
               onAction: () {
@@ -177,7 +242,8 @@ class ExploreScreen extends StatelessWidget {
                 compact: true,
                 icon: Icons.travel_explore_rounded,
                 title: 'No places match that yet',
-                message: 'Try another city, country or vibe.',
+                message:
+                    'Try another division, category or search term.',
               )
             else
               Padding(

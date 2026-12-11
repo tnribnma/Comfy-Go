@@ -23,6 +23,10 @@ class AuthProvider extends ChangeNotifier {
   Future<void> restoreSession() async {
     try {
       _user = await _service.restoreSession();
+      _error = null;
+    } on AuthException catch (error) {
+      _user = null;
+      _error = error.message;
     } catch (_) {
       _user = null;
     }
@@ -50,15 +54,36 @@ class AuthProvider extends ChangeNotifier {
     required String name,
     required String bio,
   }) async {
-    final current = _user;
-    if (current == null) return false;
+    if (_user == null) return false;
 
     _setBusy(true);
     try {
-      _user = await _service.updateProfile(
-        email: current.email,
-        name: name,
-        bio: bio,
+      _user = await _service.updateProfile(name: name, bio: bio);
+      _error = null;
+      notifyListeners();
+      return true;
+    } on AuthException catch (e) {
+      _error = e.message;
+      notifyListeners();
+      return false;
+    } catch (_) {
+      _error = 'Something went wrong. Please try again.';
+      notifyListeners();
+      return false;
+    } finally {
+      _setBusy(false);
+    }
+  }
+
+  Future<bool> changePassword({
+    required String currentPassword,
+    required String newPassword,
+  }) async {
+    _setBusy(true);
+    try {
+      await _service.changePassword(
+        currentPassword: currentPassword,
+        newPassword: newPassword,
       );
       _error = null;
       notifyListeners();

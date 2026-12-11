@@ -100,6 +100,15 @@ class SettingsScreen extends StatelessWidget {
                   ),
                   const Divider(),
                   ListTile(
+                    leading: const Icon(Icons.lock_reset_rounded),
+                    title: const Text('Change password'),
+                    trailing: const Icon(Icons.chevron_right_rounded, size: 20),
+                    onTap: () => Navigator.of(context).pushNamed(
+                      AppRoutes.changePassword,
+                    ),
+                  ),
+                  const Divider(),
+                  ListTile(
                     leading: const Icon(Icons.mail_outline_rounded),
                     title: const Text('Sign-in email'),
                     subtitle: Text(
@@ -148,9 +157,9 @@ class SettingsScreen extends StatelessWidget {
                       context,
                       title: 'Privacy',
                       message:
-                          'Your account and trips are stored only on this '
-                          'device. Nothing is uploaded to a server, and no '
-                          'analytics are collected.',
+                          'Your account, trips and saved places are stored on '
+                          'the ComfyGo server so they follow you to any device '
+                          'you sign in from. No analytics are collected.',
                     ),
                   ),
                   const Divider(),
@@ -163,9 +172,9 @@ class SettingsScreen extends StatelessWidget {
                       title: 'Help & support',
                       message:
                           'Create a trip from the Trips tab, then add '
-                          'activities to build your itinerary. Everything is '
-                          'saved automatically.\n\nStill stuck? Sign out and '
-                          'back in — your trips are kept on this device.',
+                          'activities to build your itinerary. Everything '
+                          'syncs automatically.\n\nStill stuck? Sign out and '
+                          'back in — your trips stay on your account.',
                     ),
                   ),
                 ],

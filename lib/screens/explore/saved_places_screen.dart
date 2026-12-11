@@ -29,7 +29,25 @@ class SavedPlacesScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(title: const Text('Saved places')),
-      body: saved.isEmpty
+      body: destinations.loading && destinations.all.isEmpty
+          ? const Center(child: CircularProgressIndicator())
+          : destinations.error != null && destinations.all.isEmpty
+          ? EmptyState(
+              icon: Icons.cloud_off_rounded,
+              title: 'Saved places are out of reach',
+              message: destinations.error!,
+              actionLabel: 'Try again',
+              onAction: destinations.retry,
+            )
+          : favorites.error != null && saved.isEmpty
+          ? EmptyState(
+              icon: Icons.cloud_off_rounded,
+              title: 'Could not load your saved places',
+              message: favorites.error!,
+              actionLabel: 'Try again',
+              onAction: favorites.refresh,
+            )
+          : saved.isEmpty
           ? EmptyState(
               icon: Icons.favorite_border_rounded,
               title: 'No saved places yet',

@@ -1,0 +1,21 @@
+{
+  // A physical phone cannot use the emulator-only 10.0.2.2 address, so it gets
+  // this machine's Wi-Fi address. Update it if the machine's IP changes.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ComfyGo (physical phone over Wi-Fi)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["--dart-define=API_BASE_URL=http://192.168.10.109:8000"]
+    },
+    {
+      "name": "ComfyGo (Android emulator)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["--dart-define=API_BASE_URL=http://10.0.2.2:8000"]
+    }
+  ]
+}

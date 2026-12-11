@@ -1,9 +1,26 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../core/assets/destination_photos.dart';
 import '../core/theme/app_spacing.dart';
+import '../core/utils/feedback.dart';
 import '../data/models/destination.dart';
 import '../state/favorites_provider.dart';
 import 'app_surface.dart';
+
+Future<void> _toggleSaved(
+  BuildContext context,
+  FavoritesProvider favorites,
+  String destinationId,
+) async {
+  final saved = await favorites.toggle(destinationId);
+  if (!saved && context.mounted) {
+    showAppSnackBar(
+      context,
+      favorites.error ?? 'Could not update your saved places.',
+      isError: true,
+    );
+  }
+}
 
 class FeaturedDestinationCard extends StatelessWidget {
   const FeaturedDestinationCard({
@@ -33,23 +50,9 @@ class FeaturedDestinationCard extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                    colors: gradient,
-                  ),
-                ),
-              ),
-              Positioned(
-                right: -18,
-                bottom: 26,
-                child: Icon(
-                  destination.icon,
-                  size: 150,
-                  color: Colors.white.withValues(alpha: 0.16),
-                ),
+              DestinationPhoto(
+                photo: destination.photoKey,
+                colors: gradient,
               ),
               Positioned.fill(
                 child: DecoratedBox(
@@ -58,11 +61,11 @@ class FeaturedDestinationCard extends StatelessWidget {
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
                       colors: [
+                        Colors.black.withValues(alpha: 0.16),
                         Colors.transparent,
-                        Colors.black.withValues(alpha: 0.08),
-                        Colors.black.withValues(alpha: 0.52),
+                        Colors.black.withValues(alpha: 0.62),
                       ],
-                      stops: const [0.3, 0.6, 1],
+                      stops: const [0, 0.42, 1],
                     ),
                   ),
                 ),
@@ -78,7 +81,8 @@ class FeaturedDestinationCard extends StatelessWidget {
                       shape: const CircleBorder(),
                       child: IconButton(
                         tooltip: isSaved ? 'Remove from saved' : 'Save place',
-                        onPressed: () => favorites.toggle(destination.id),
+                        onPressed: () =>
+                            _toggleSaved(context, favorites, destination.id),
                         icon: Icon(
                           isSaved
                               ? Icons.favorite_rounded
@@ -140,7 +144,7 @@ class FeaturedDestinationCard extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      '${destination.country} · ${destination.category}',
+                      '${destination.division} · ${destination.category}',
                       style: theme.textTheme.bodySmall?.copyWith(
                         color: Colors.white.withValues(alpha: 0.85),
                       ),
@@ -172,18 +176,16 @@ class DestinationTile extends StatelessWidget {
       padding: const EdgeInsets.all(AppSpacing.md),
       child: Row(
         children: [
-          Container(
-            width: 66,
-            height: 66,
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
+          ClipRRect(
+            borderRadius: BorderRadius.circular(AppRadius.md),
+            child: SizedBox(
+              width: 76,
+              height: 76,
+              child: DestinationPhoto(
+                photo: destination.photoKey,
                 colors: destination.gradient,
               ),
-              borderRadius: BorderRadius.circular(AppRadius.md),
             ),
-            child: Icon(destination.icon, color: Colors.white, size: 28),
           ),
           const SizedBox(width: AppSpacing.md),
           Expanded(
@@ -198,7 +200,7 @@ class DestinationTile extends StatelessWidget {
                 ),
                 const SizedBox(height: 3),
                 Text(
-                  '${destination.country} · ${destination.category}',
+                  '${destination.division} · ${destination.category}',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: theme.textTheme.bodySmall,
@@ -239,7 +241,8 @@ class DestinationTile extends StatelessWidget {
                 children: [
                   IconButton(
                     tooltip: isSaved ? 'Remove from saved' : 'Save place',
-                    onPressed: () => favorites.toggle(destination.id),
+                    onPressed: () =>
+                        _toggleSaved(context, favorites, destination.id),
                     icon: Icon(
                       isSaved
                           ? Icons.favorite_rounded

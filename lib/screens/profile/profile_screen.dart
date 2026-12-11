@@ -18,9 +18,9 @@ class ProfileScreen extends StatelessWidget {
         title: const Text('Help & support'),
         content: const Text(
           'ComfyGo is designed to be simple. Create a trip, add activities to '
-          'your itinerary, and everything is saved automatically on this '
-          'device.\n\nIf something feels off, try closing and reopening the '
-          'app — your trips will still be there.',
+          'your itinerary, and everything syncs to your account '
+          'automatically.\n\nIf something feels off, check that the ComfyGo '
+          'server is reachable, then pull up your trips again.',
         ),
         actions: [
           TextButton(
@@ -145,6 +145,15 @@ class ProfileScreen extends StatelessWidget {
                     trailing: const Icon(Icons.chevron_right_rounded, size: 20),
                     onTap: () =>
                         Navigator.of(context).pushNamed(AppRoutes.editProfile),
+                  ),
+                  const Divider(),
+                  ListTile(
+                    leading: const Icon(Icons.lock_reset_rounded),
+                    title: const Text('Change password'),
+                    trailing: const Icon(Icons.chevron_right_rounded, size: 20),
+                    onTap: () => Navigator.of(context).pushNamed(
+                      AppRoutes.changePassword,
+                    ),
                   ),
                   const Divider(),
                   ListTile(

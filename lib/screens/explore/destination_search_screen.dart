@@ -80,7 +80,17 @@ class _DestinationSearchScreenState extends State<DestinationSearchScreen> {
           ),
         ),
       ),
-      body: Column(
+      body: destinations.loading && destinations.all.isEmpty
+          ? const Center(child: CircularProgressIndicator())
+          : destinations.error != null && destinations.all.isEmpty
+          ? EmptyState(
+              icon: Icons.cloud_off_rounded,
+              title: 'Destinations are out of reach',
+              message: destinations.error!,
+              actionLabel: 'Try again',
+              onAction: destinations.retry,
+            )
+          : Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SizedBox(

@@ -135,13 +135,22 @@ class _TripFormScreenState extends State<TripFormScreen> {
       gradientIndex: destination.gradientIndex,
     );
 
-    if (_isEditing) {
-      await provider.updateTrip(trip);
-    } else {
-      await provider.addTrip(trip);
-    }
+    final saved = _isEditing
+        ? await provider.updateTrip(trip)
+        : await provider.addTrip(trip);
 
     if (!mounted) return;
+    setState(() => _saving = false);
+
+    if (!saved) {
+      showAppSnackBar(
+        context,
+        provider.error ?? 'Could not save this trip. Please try again.',
+        isError: true,
+      );
+      return;
+    }
+
     showAppSnackBar(
       context,
       _isEditing ? 'Trip updated' : 'Trip created — start adding plans',
@@ -469,7 +478,11 @@ class _DestinationPickerSheetState extends State<_DestinationPickerSheet> {
             child: results.isEmpty
                 ? Center(
                     child: Text(
-                      'No destinations match "$_query".',
+                      widget.destinations.isEmpty
+                          ? 'Destinations haven\'t loaded yet. Close this '
+                                'sheet and try again.'
+                          : 'No destinations match "$_query".',
+                      textAlign: TextAlign.center,
                       style: theme.textTheme.bodyMedium,
                     ),
                   )

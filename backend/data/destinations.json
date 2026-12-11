@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "dhaka-city",
+    "name": "Dhaka City",
+    "country": "Bangladesh",
+    "region": "Dhaka",
+    "category": "City",
+    "summary": "Rickshaw bells, Mughal lanes and the busiest river port in the country.",
+    "description": "Dhaka mixes 400-year-old Mughal architecture with a modern skyline, street food and the constant hum of rickshaws. Base yourself here to day-trip to Sonargaon and Savar, and eat your way through Old Dhaka.",
+    "highlights": [
+      "Old Dhaka biryani and bakarkhani crawl",
+      "Rickshaw ride through Shakhari Bazaar",
+      "Sunset ferry-watching at Sadarghat",
+      "Armenian Church and Star Mosque lanes"
+    ],
+    "tags": ["Street food", "History", "Markets", "Photography"],
+    "rating": 4.4,
+    "reviews": 2140,
+    "bestSeason": "November - February",
+    "priceLevel": 2,
+    "gradientIndex": 0,
+    "icon": "location_city",
+    "latitude": 23.8103,
+    "longitude": 90.4125,
+    "photo": "dhaka-city",
+    "attractions": [
+      {"name": "Ahsan Manzil", "category": "Heritage", "distanceKm": 4.5, "latitude": 23.7221, "longitude": 90.4112, "summary": "Pink Mughal palace turned riverside museum"},
+      {"name": "Lalbagh Fort", "category": "Heritage", "distanceKm": 3.2, "latitude": 23.7186, "longitude": 90.3884, "summary": "Unfinished Mughal fort with gardens and a tomb"},
+      {"name": "Sadarghat Launch Terminal", "category": "City", "distanceKm": 5.0, "latitude": 23.7080, "longitude": 90.4100, "summary": "Chaotic river port with ferries heading south"}
+    ],
+    "restaurants": [
+      {"name": "Haji Biriyani", "cuisine": "Mughlai", "dish": "Mutton kacchi biryani", "avgCost": 250, "rating": 4.7, "summary": "Old Dhaka institution serving since 1939"},
+      {"name": "Beauty Lassi & Sweets", "cuisine": "Desserts", "dish": "Mishti doi and borhani", "avgCost": 120, "rating": 4.5, "summary": "Thick sweet yoghurt in a crowded lane"},
+      {"name": "Star Kabab & Restaurant", "cuisine": "Bangladeshi", "dish": "Kacchi biryani and kabab", "avgCost": 300, "rating": 4.4, "summary": "Comfortable sit-down branch in Dhanmondi"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Purbani", "type": "Hotel", "pricePerNight": 4500, "rating": 4.2, "summary": "Central Motijheel base near the old city"},
+      {"name": "Waterside Guesthouse", "type": "Guesthouse", "pricePerNight": 2800, "rating": 4.3, "summary": "Quiet rooms a short walk from Sadarghat"}
+    ],
+    "transport": [
+      {"mode": "Metro rail", "origin": "Within Dhaka", "durationHours": 0.4, "cost": 40, "bestFor": "Beating the traffic", "note": "MRT Line 6 runs Uttara to Motijheel; avoid 8-10am and 5-8pm."},
+      {"mode": "Rickshaw", "origin": "Within Dhaka", "durationHours": 0.5, "cost": 150, "bestFor": "Old Dhaka lanes", "note": "Agree the fare first or use a ride-hailing app."},
+      {"mode": "Bus", "origin": "Within Dhaka", "durationHours": 0.7, "cost": 30, "bestFor": "Budget travel", "note": "Frequent but very crowded at rush hour."}
+    ],
+    "budget": {"transport": 800, "accommodation": 3500, "food": 1200, "activities": 600}
+  },
+  {
+    "id": "sonargaon",
+    "name": "Sonargaon",
+    "country": "Bangladesh",
+    "region": "Dhaka",
+    "category": "Heritage",
+    "summary": "A deserted merchant city of colonnaded houses and a folk-art museum.",
+    "description": "Panam City's crumbling 19th-century merchant mansions sit 30 km from Dhaka beside the Folk Art and Crafts Museum. It is an easy, atmospheric half-day escape from the capital.",
+    "highlights": [
+      "Walk the mossy Panam City mansions",
+      "Folk Art and Crafts Museum collection",
+      "Quiet courtyard of Lok Shilpa Jadughar",
+      "Rickshaw ride through the village bazaar"
+    ],
+    "tags": ["Day trip", "Colonial", "Museum", "Photography"],
+    "rating": 4.3,
+    "reviews": 860,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "museum",
+    "latitude": 23.6390,
+    "longitude": 90.5997,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Panam City", "category": "Heritage", "distanceKm": 0.5, "latitude": 23.6390, "longitude": 90.5997, "summary": "Row of decaying colonial merchant houses"},
+      {"name": "Folk Art Museum", "category": "Museum", "distanceKm": 0.8, "latitude": 23.6420, "longitude": 90.5950, "summary": "Textiles, pottery and rural crafts"},
+      {"name": "Goaldi Mosque", "category": "Heritage", "distanceKm": 2.0, "latitude": 23.6480, "longitude": 90.6020, "summary": "Small 15th-century brick mosque"}
+    ],
+    "restaurants": [
+      {"name": "Panam Restaurant", "cuisine": "Bangladeshi", "dish": "Fish curry with rice", "avgCost": 350, "rating": 4.1, "summary": "Garden restaurant near the museum"},
+      {"name": "Sonargaon Sweets", "cuisine": "Desserts", "dish": "Kacha golla", "avgCost": 100, "rating": 4.4, "summary": "Local sweet shop on the main road"}
+    ],
+    "accommodations": [
+      {"name": "Panam City Resort", "type": "Resort", "pricePerNight": 3200, "rating": 4.2, "summary": "Garden cottages a short walk from Panam City"},
+      {"name": "Sonargaon Guesthouse", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.9, "summary": "Simple rooms for an overnight stay"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Gulistan)", "durationHours": 1.0, "cost": 80, "bestFor": "Cheapest option", "note": "Local buses leave Gulistan every few minutes."},
+      {"mode": "Rideshare car", "origin": "Dhaka", "durationHours": 1.2, "cost": 900, "bestFor": "Groups and families", "note": "Book a round trip so you are not stranded in the evening."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 0.6, "cost": 60, "bestFor": "Quick and comfortable", "note": "Get off at Mograpara and take a short rickshaw ride."}
+    ],
+    "budget": {"transport": 700, "accommodation": 2500, "food": 900, "activities": 300}
+  },
+  {
+    "id": "ahsan-manzil",
+    "name": "Ahsan Manzil",
+    "country": "Bangladesh",
+    "region": "Dhaka",
+    "category": "Heritage",
+    "summary": "The pink palace on the Buriganga that tells Old Dhaka's story.",
+    "description": "Once the seat of the Nawabs of Dhaka, Ahsan Manzil is now a museum of portraits, coins and grand halls. Pair it with a Buriganga boat ride and the lanes of Old Dhaka.",
+    "highlights": [
+      "Pink facade and grand Durbar Hall",
+      "Riverside garden at sunset",
+      "Mughal-era portraits and coins",
+      "Wooden boat ride on the Buriganga"
+    ],
+    "tags": ["Museum", "Mughal", "Riverside", "History"],
+    "rating": 4.5,
+    "reviews": 1420,
+    "bestSeason": "October - March",
+    "priceLevel": 1,
+    "gradientIndex": 4,
+    "icon": "museum",
+    "latitude": 23.7221,
+    "longitude": 90.4112,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Lalbagh Fort", "category": "Heritage", "distanceKm": 2.5, "latitude": 23.7186, "longitude": 90.3884, "summary": "Mughal fort and gardens"},
+      {"name": "Star Mosque", "category": "Heritage", "distanceKm": 2.0, "latitude": 23.7180, "longitude": 90.4010, "summary": "Tiled mosque with star mosaics"},
+      {"name": "Armenian Church", "category": "Heritage", "distanceKm": 1.2, "latitude": 23.7230, "longitude": 90.4050, "summary": "Restored 18th-century church in Armanitola"}
+    ],
+    "restaurants": [
+      {"name": "Star Kabab & Restaurant", "cuisine": "Bangladeshi", "dish": "Kacchi biryani", "avgCost": 300, "rating": 4.5, "summary": "Local favourite for a hearty lunch"},
+      {"name": "Beauty Lassi & Sweets", "cuisine": "Desserts", "dish": "Borrani and mishti doi", "avgCost": 110, "rating": 4.5, "summary": "Classic Old Dhaka refreshment stop"}
+    ],
+    "accommodations": [
+      {"name": "Old Dhaka Heritage Stay", "type": "Guesthouse", "pricePerNight": 2600, "rating": 4.1, "summary": "Restored house near the river"},
+      {"name": "Hotel Purbani", "type": "Hotel", "pricePerNight": 4500, "rating": 4.2, "summary": "Comfortable rooms a short ride away"}
+    ],
+    "transport": [
+      {"mode": "Rickshaw", "origin": "Within Dhaka", "durationHours": 0.4, "cost": 120, "bestFor": "Lanes and alleyways", "note": "The most atmospheric way to reach the palace."},
+      {"mode": "Rideshare car", "origin": "Gulistan", "durationHours": 0.3, "cost": 250, "bestFor": "Rainy days", "note": "Traffic is heavy after 4pm."},
+      {"mode": "Bus", "origin": "Gulistan", "durationHours": 0.4, "cost": 25, "bestFor": "Budget travel", "note": "Get down at Sadarghat and walk 10 minutes."}
+    ],
+    "budget": {"transport": 600, "accommodation": 3000, "food": 1000, "activities": 400}
+  },
+  {
+    "id": "lalbagh-fort",
+    "name": "Lalbagh Fort",
+    "country": "Bangladesh",
+    "region": "Dhaka",
+    "category": "Heritage",
+    "summary": "An unfinished Mughal fort wrapped in gardens in the heart of Old Dhaka.",
+    "description": "Lalbagh Fort was begun in 1678 and never finished, leaving a mosque, a tomb and shady gardens behind its walls. It is a calm hour of history between street-food stops in Old Dhaka.",
+    "highlights": [
+      "Pari Bibi's mausoleum",
+      "Fort mosque and hammam remains",
+      "Shady Mughal gardens",
+      "Evening walk around the southern gate"
+    ],
+    "tags": ["Mughal", "Fort", "Gardens", "History"],
+    "rating": 4.3,
+    "reviews": 1180,
+    "bestSeason": "October - March",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "castle",
+    "latitude": 23.7186,
+    "longitude": 90.3884,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Ahsan Manzil", "category": "Heritage", "distanceKm": 2.5, "latitude": 23.7221, "longitude": 90.4112, "summary": "Pink palace museum by the river"},
+      {"name": "Dhakeshwari Temple", "category": "Heritage", "distanceKm": 1.8, "latitude": 23.7230, "longitude": 90.3920, "summary": "National temple of Bangladesh"},
+      {"name": "Shakhari Bazaar", "category": "City", "distanceKm": 0.6, "latitude": 23.7130, "longitude": 90.3970, "summary": "Old jewelers' lane and Hindu quarter"}
+    ],
+    "restaurants": [
+      {"name": "Haji Biriyani", "cuisine": "Mughlai", "dish": "Mutton kacchi biryani", "avgCost": 250, "rating": 4.7, "summary": "Historic biryani shop a short walk away"},
+      {"name": "Nanna Biriyani", "cuisine": "Bangladeshi", "dish": "Kacchi biryani", "avgCost": 300, "rating": 4.4, "summary": "Air-conditioned biryani restaurant"}
+    ],
+    "accommodations": [
+      {"name": "Old Dhaka Heritage Stay", "type": "Guesthouse", "pricePerNight": 2600, "rating": 4.1, "summary": "Restored house near the fort"},
+      {"name": "Hotel Purbani", "type": "Hotel", "pricePerNight": 4500, "rating": 4.2, "summary": "Central hotel with easy transport"}
+    ],
+    "transport": [
+      {"mode": "Rickshaw", "origin": "Within Dhaka", "durationHours": 0.3, "cost": 100, "bestFor": "Short hops", "note": "Most drivers know the fort's south gate."},
+      {"mode": "Rideshare car", "origin": "Gulistan", "durationHours": 0.3, "cost": 220, "bestFor": "Families", "note": "Ask to be dropped at the main ticket counter."},
+      {"mode": "Bus", "origin": "Gulistan", "durationHours": 0.4, "cost": 20, "bestFor": "Budget travel", "note": "Walk in from Victoria Park."}
+    ],
+    "budget": {"transport": 600, "accommodation": 3000, "food": 1000, "activities": 400}
+  },
+  {
+    "id": "national-martyrs-memorial",
+    "name": "National Martyrs' Memorial",
+    "country": "Bangladesh",
+    "region": "Dhaka",
+    "category": "Heritage",
+    "summary": "Seven concrete pillars rising over the Savar plain in memory of 1971.",
+    "description": "The National Martyrs' Memorial (Sriti Shoudho) is the country's most important monument, set in quiet gardens outside Savar. Come early or at sunset when the light softens and the crowds thin.",
+    "highlights": [
+      "Seven tapered pillars and reflecting pools",
+      "Quiet memorial gardens",
+      "1971 liberation history",
+      "Sunset photography from the lawns"
+    ],
+    "tags": ["Monument", "History", "Gardens", "Day trip"],
+    "rating": 4.7,
+    "reviews": 1930,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 3,
+    "icon": "monument",
+    "latitude": 23.9530,
+    "longitude": 90.2580,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "National Botanical Garden", "category": "Nature", "distanceKm": 9.0, "latitude": 23.8750, "longitude": 90.2500, "summary": "Lakes and greenhouses on the edge of the city"},
+      {"name": "Jahangirnagar University", "category": "Nature", "distanceKm": 7.0, "latitude": 23.8830, "longitude": 90.2670, "summary": "Leafy campus with winter birds"},
+      {"name": "Savar Dairy Farm", "category": "Nature", "distanceKm": 3.0, "latitude": 23.9400, "longitude": 90.2700, "summary": "Historic farm with wide open fields"}
+    ],
+    "restaurants": [
+      {"name": "Savar Biryani House", "cuisine": "Bangladeshi", "dish": "Beef tehari", "avgCost": 200, "rating": 4.2, "summary": "Quick local lunch near the highway"},
+      {"name": "Panshi Restaurant", "cuisine": "Bangladeshi", "dish": "Grilled chicken", "avgCost": 350, "rating": 4.3, "summary": "Highway restaurant with parking"}
+    ],
+    "accommodations": [
+      {"name": "Savar Highway Hotel", "type": "Hotel", "pricePerNight": 2200, "rating": 3.9, "summary": "Basic rooms for an early start"},
+      {"name": "Dhaka City Hotel", "type": "Hotel", "pricePerNight": 3800, "rating": 4.2, "summary": "Stay in the capital and make a day trip"}
+    ],
+    "transport": [
+      {"mode": "Rideshare car", "origin": "Dhaka", "durationHours": 1.0, "cost": 800, "bestFor": "Direct trips", "note": "The Nabinagar-Savar road is fastest outside rush hour."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 1.0, "cost": 50, "bestFor": "Cheapest option", "note": "Take a Savar-bound bus and get down at the memorial gate."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 0.8, "cost": 50, "bestFor": "Comfortable ride", "note": "Get down at Jirampara or Savar and take a CNG."}
+    ],
+    "budget": {"transport": 500, "accommodation": 2200, "food": 800, "activities": 200}
+  },
+  {
+    "id": "coxs-bazar",
+    "name": "Cox's Bazar",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Beach",
+    "summary": "The world's longest natural sea beach, best at sunrise and sunset.",
+    "description": "A 120 km ribbon of sand runs along Cox's Bazar, busy near town and nearly empty south of Himchari. Come in winter for clear skies, seafood grills and long dawn walks.",
+    "highlights": [
+      "Sunrise walk on the world's longest beach",
+      "Himchari waterfall and hilltop viewpoint",
+      "Seafood grills at Kolatoli",
+      "Burmese market and beach side bazaar"
+    ],
+    "tags": ["Beach", "Sunrise", "Seafood", "Family"],
+    "rating": 4.6,
+    "reviews": 3120,
+    "bestSeason": "November - February",
+    "priceLevel": 2,
+    "gradientIndex": 2,
+    "icon": "beach_access",
+    "latitude": 21.4272,
+    "longitude": 92.0058,
+    "photo": "coxs-bazar",
+    "attractions": [
+      {"name": "Himchari National Park", "category": "Nature", "distanceKm": 12.0, "latitude": 21.3500, "longitude": 92.0300, "summary": "Falls, forest and a hilltop sea view"},
+      {"name": "Inani Beach", "category": "Beach", "distanceKm": 28.0, "latitude": 21.2200, "longitude": 92.0500, "summary": "Quiet stretch of coral-flecked sand"},
+      {"name": "Radiant Fish World", "category": "Museum", "distanceKm": 6.5, "latitude": 21.4460, "longitude": 92.0160, "summary": "Aquarium of Bay of Bengal marine life"}
+    ],
+    "restaurants": [
+      {"name": "Jhawban Restaurant", "cuisine": "Seafood", "dish": "Grilled rupchanda and prawns", "avgCost": 700, "rating": 4.4, "summary": "Beach-front seafood with sunset tables"},
+      {"name": "Poushee Restaurant", "cuisine": "Bangladeshi", "dish": "Fish thali", "avgCost": 400, "rating": 4.3, "summary": "Family-friendly local restaurant"},
+      {"name": "Devine Sea Breeze", "cuisine": "Seafood", "dish": "Lobster and mixed grill", "avgCost": 900, "rating": 4.2, "summary": "Rooftop dining above the road"}
+    ],
+    "accommodations": [
+      {"name": "Ocean Paradise", "type": "Resort", "pricePerNight": 6000, "rating": 4.4, "summary": "Pool and beach access at Kolatoli"},
+      {"name": "Hotel Sea Crown", "type": "Hotel", "pricePerNight": 3200, "rating": 4.1, "summary": "Sea-view rooms in the main tourist zone"}
+    ],
+    "transport": [
+      {"mode": "Flight", "origin": "Dhaka", "durationHours": 1.2, "cost": 5500, "bestFor": "Saving time", "note": "Cox's Bazar airport is 10 minutes from the beach."},
+      {"mode": "Bus", "origin": "Dhaka (Arambagh)", "durationHours": 10.0, "cost": 1400, "bestFor": "Budget night travel", "note": "Sleeper coaches leave in the evening."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 8.0, "cost": 900, "bestFor": "Comfortable ride", "note": "Take the Cox's Bazar Express and continue by CNG."}
+    ],
+    "budget": {"transport": 1500, "accommodation": 3000, "food": 1200, "activities": 900}
+  },
+  {
+    "id": "saint-martins",
+    "name": "Saint Martin's Island",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Island",
+    "summary": "A tiny coral island of clear water, coconut groves and slow evenings.",
+    "description": "Saint Martin's is Bangladesh's only coral island, a few hours by boat from Teknaf. Days are for snorkelling and cycling, nights for fresh fish and stars.",
+    "highlights": [
+      "Boat trip from Teknaf over turquoise water",
+      "Snorkelling around Chera Dwip",
+      "Cycling the length of the island",
+      "Fresh lobster and grilled fish at sunset"
+    ],
+    "tags": ["Island", "Snorkelling", "Beach", "Slow travel"],
+    "rating": 4.7,
+    "reviews": 1560,
+    "bestSeason": "November - March",
+    "priceLevel": 2,
+    "gradientIndex": 1,
+    "icon": "sailing",
+    "latitude": 20.6260,
+    "longitude": 92.3200,
+    "photo": "saint-martins",
+    "attractions": [
+      {"name": "Chera Dwip", "category": "Island", "distanceKm": 2.0, "latitude": 20.6100, "longitude": 92.3100, "summary": "Sandbar islet walkable at low tide"},
+      {"name": "North Beach", "category": "Beach", "distanceKm": 0.8, "latitude": 20.6300, "longitude": 92.3200, "summary": "Calm shallow water for swimming"},
+      {"name": "Coconut Grove Trail", "category": "Nature", "distanceKm": 1.5, "latitude": 20.6220, "longitude": 92.3180, "summary": "Shaded path through the island's palms"}
+    ],
+    "restaurants": [
+      {"name": "Beach Point Restaurant", "cuisine": "Seafood", "dish": "Grilled lobster", "avgCost": 900, "rating": 4.4, "summary": "Toes-in-the-sand dining"},
+      {"name": "Island Homestyle Kitchen", "cuisine": "Bangladeshi", "dish": "Coconut fish curry", "avgCost": 400, "rating": 4.2, "summary": "Family-run kitchen near the jetty"}
+    ],
+    "accommodations": [
+      {"name": "Coral View Resort", "type": "Resort", "pricePerNight": 5500, "rating": 4.3, "summary": "Cottages facing the lagoon"},
+      {"name": "Saint Martin's Cottages", "type": "Cottage", "pricePerNight": 2800, "rating": 4.0, "summary": "Simple huts a minute from the water"}
+    ],
+    "transport": [
+      {"mode": "Bus + boat", "origin": "Dhaka to Teknaf", "durationHours": 14.0, "cost": 2500, "bestFor": "The classic route", "note": "Overnight bus to Teknaf, then the morning tourist ship."},
+      {"mode": "Flight + boat", "origin": "Dhaka to Cox's Bazar", "durationHours": 5.0, "cost": 7000, "bestFor": "Short trips", "note": "Fly to Cox's Bazar, drive to Teknaf, then take the ship."},
+      {"mode": "Tourist ship", "origin": "Teknaf", "durationHours": 2.0, "cost": 1200, "bestFor": "Sea views", "note": "Boats usually leave once in the morning; check the tide."}
+    ],
+    "budget": {"transport": 2000, "accommodation": 3500, "food": 1500, "activities": 1200}
+  },
+  {
+    "id": "bandarban",
+    "name": "Bandarban",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Hill",
+    "summary": "Cloud-wrapped ridgelines, Marma villages and the road to Nilgiri.",
+    "description": "Bandarban is the highest hill district in Bangladesh, with winding roads up to Nilgiri and Chimbuk and trails down to Boga Lake. It rewards anyone willing to trade comfort for clouds.",
+    "highlights": [
+      "Nilgiri cloud viewpoint at dawn",
+      "Chimbuk hill road and tea stalls",
+      "Boga Lake trek",
+      "Marma village lunch and bamboo weaving"
+    ],
+    "tags": ["Hills", "Trekking", "Clouds", "Indigenous culture"],
+    "rating": 4.7,
+    "reviews": 2400,
+    "bestSeason": "October - March",
+    "priceLevel": 2,
+    "gradientIndex": 5,
+    "icon": "terrain",
+    "latitude": 22.1953,
+    "longitude": 92.2184,
+    "photo": "bandarban",
+    "attractions": [
+      {"name": "Nilgiri Hill", "category": "Hill", "distanceKm": 45.0, "latitude": 21.9300, "longitude": 92.3500, "summary": "Military-run viewpoint above the clouds"},
+      {"name": "Boga Lake", "category": "Lake", "distanceKm": 70.0, "latitude": 21.9700, "longitude": 92.4600, "summary": "Deep hill lake reached on foot"},
+      {"name": "Golden Temple", "category": "Heritage", "distanceKm": 4.0, "latitude": 22.2000, "longitude": 92.2200, "summary": "Buddhist temple above the town"}
+    ],
+    "restaurants": [
+      {"name": "Nilgiri Restaurant", "cuisine": "Bangladeshi", "dish": "Chicken curry and paratha", "avgCost": 450, "rating": 4.2, "summary": "Warm food with a cloud-level view"},
+      {"name": "Bamboo Kitchen", "cuisine": "Indigenous", "dish": "Bamboo-smoked pork", "avgCost": 350, "rating": 4.5, "summary": "Marma home kitchen in the hills"}
+    ],
+    "accommodations": [
+      {"name": "Nilgiri Resort", "type": "Resort", "pricePerNight": 6500, "rating": 4.4, "summary": "Army-run cottages on the ridge"},
+      {"name": "Bandarban Hill Guesthouse", "type": "Guesthouse", "pricePerNight": 2500, "rating": 4.1, "summary": "Simple rooms in the town centre"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Arambagh)", "durationHours": 11.0, "cost": 1300, "bestFor": "Budget travel", "note": "Overnight coaches reach Bandarban in the morning."},
+      {"mode": "Flight + car", "origin": "Dhaka to Chattogram", "durationHours": 5.0, "cost": 6500, "bestFor": "Saving time", "note": "Fly to Chattogram then hire a car for the 2.5 hour climb."},
+      {"mode": "Jeep", "origin": "Bandarban town", "durationHours": 2.0, "cost": 2500, "bestFor": "Nilgiri and Chimbuk", "note": "Hire a jeep for the hill road; shared seats are cheaper."}
+    ],
+    "budget": {"transport": 1800, "accommodation": 3000, "food": 1200, "activities": 1000}
+  },
+  {
+    "id": "rangamati",
+    "name": "Rangamati",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Hill",
+    "summary": "A lake town of hanging bridges, island villages and green hills.",
+    "description": "Kaptai Lake fills the valleys around Rangamati, turning hilltops into islands. Boat hops between Chakma villages, the hanging bridge and Rajban Bihar temple make an easy two-day loop.",
+    "highlights": [
+      "Kaptai Lake boat tour",
+      "Hanging bridge over the lake",
+      "Rajban Bihar Buddhist temple",
+      "Chakma village lunch on an island"
+    ],
+    "tags": ["Lake", "Boats", "Hills", "Temples"],
+    "rating": 4.5,
+    "reviews": 1720,
+    "bestSeason": "October - March",
+    "priceLevel": 2,
+    "gradientIndex": 7,
+    "icon": "landscape",
+    "latitude": 22.6533,
+    "longitude": 92.1735,
+    "photo": "lake",
+    "attractions": [
+      {"name": "Kaptai Lake", "category": "Lake", "distanceKm": 2.0, "latitude": 22.6500, "longitude": 92.1800, "summary": "Reservoir dotted with hill islands"},
+      {"name": "Hanging Bridge", "category": "Landmark", "distanceKm": 5.0, "latitude": 22.6330, "longitude": 92.1900, "summary": "Long footbridge over the lake"},
+      {"name": "Rajban Bihar", "category": "Heritage", "distanceKm": 3.5, "latitude": 22.6390, "longitude": 92.1700, "summary": "Buddhist monastery and meditation centre"}
+    ],
+    "restaurants": [
+      {"name": "Lake View Restaurant", "cuisine": "Bangladeshi", "dish": "Kaptai fish fry", "avgCost": 400, "rating": 4.2, "summary": "Terrace tables over the water"},
+      {"name": "Chakma Kitchen", "cuisine": "Indigenous", "dish": "Bamboo chicken curry", "avgCost": 300, "rating": 4.5, "summary": "Home-style hill cooking"}
+    ],
+    "accommodations": [
+      {"name": "Parjatan Holiday Complex", "type": "Hotel", "pricePerNight": 3800, "rating": 4.1, "summary": "Government-run rooms with lake views"},
+      {"name": "Rangamati Guesthouse", "type": "Guesthouse", "pricePerNight": 2200, "rating": 3.9, "summary": "Budget rooms near the jetty"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Arambagh)", "durationHours": 10.0, "cost": 1200, "bestFor": "Budget travel", "note": "Overnight buses run to Rangamati via Chattogram."},
+      {"mode": "Flight + car", "origin": "Dhaka to Chattogram", "durationHours": 5.0, "cost": 6000, "bestFor": "Saving time", "note": "Fly to Chattogram, then 2 hours by road."},
+      {"mode": "Boat", "origin": "Rangamati jetty", "durationHours": 3.0, "cost": 800, "bestFor": "Island hopping", "note": "Charter a boat for the day and agree the stops first."}
+    ],
+    "budget": {"transport": 1600, "accommodation": 2800, "food": 1100, "activities": 900}
+  },
+  {
+    "id": "khagrachhari",
+    "name": "Khagrachhari",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Hill",
+    "summary": "Waterfalls, caves and quiet hill roads far from the tourist trail.",
+    "description": "Khagrachhari is the least-visited of the three hill districts, with Alutila cave, Richhang waterfall and small Tripura villages. It is for travellers who like rough roads and empty viewpoints.",
+    "highlights": [
+      "Alutila Mysterious Cave",
+      "Richhang waterfall swim",
+      "Horticulture park viewpoints",
+      "Tripura village walks"
+    ],
+    "tags": ["Hills", "Caves", "Waterfalls", "Offbeat"],
+    "rating": 4.4,
+    "reviews": 760,
+    "bestSeason": "October - March",
+    "priceLevel": 2,
+    "gradientIndex": 5,
+    "icon": "terrain",
+    "latitude": 23.1193,
+    "longitude": 91.9847,
+    "photo": "bandarban",
+    "attractions": [
+      {"name": "Alutila Cave", "category": "Nature", "distanceKm": 8.0, "latitude": 23.1500, "longitude": 91.9700, "summary": "Narrow natural tunnel through the hill"},
+      {"name": "Richhang Waterfall", "category": "Waterfall", "distanceKm": 18.0, "latitude": 23.1800, "longitude": 91.9300, "summary": "Cool pool below a jungle cascade"},
+      {"name": "Horticulture Park", "category": "Nature", "distanceKm": 3.0, "latitude": 23.1250, "longitude": 91.9800, "summary": "Garden with valley views"}
+    ],
+    "restaurants": [
+      {"name": "Parbat Restaurant", "cuisine": "Bangladeshi", "dish": "Hill chicken curry", "avgCost": 300, "rating": 4.2, "summary": "Local spot in the town centre"},
+      {"name": "Tripura Home Kitchen", "cuisine": "Indigenous", "dish": "Bamboo shoot curry", "avgCost": 250, "rating": 4.4, "summary": "Simple home-cooked lunch"}
+    ],
+    "accommodations": [
+      {"name": "Parjatan Motel", "type": "Hotel", "pricePerNight": 2800, "rating": 4.0, "summary": "Government motel with hill views"},
+      {"name": "Khagrachhari Guesthouse", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.8, "summary": "Clean budget rooms"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Arambagh)", "durationHours": 11.0, "cost": 1200, "bestFor": "Budget travel", "note": "Overnight coach via Chattogram."},
+      {"mode": "Flight + car", "origin": "Dhaka to Chattogram", "durationHours": 6.0, "cost": 6500, "bestFor": "Saving time", "note": "Fly to Chattogram then drive 3 hours."},
+      {"mode": "CNG", "origin": "Khagrachhari town", "durationHours": 0.8, "cost": 600, "bestFor": "Waterfalls and caves", "note": "Hire for the day and agree a return time."}
+    ],
+    "budget": {"transport": 1500, "accommodation": 2500, "food": 1000, "activities": 800}
+  },
+  {
+    "id": "sajek-valley",
+    "name": "Sajek Valley",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Hill",
+    "summary": "A sea of clouds at sunrise, reached by a legendary winding road.",
+    "description": "Sajek sits on the border with Tripura, high enough that clouds roll through the valley at dawn. The journey over the Sajek road is half the attraction; go midweek to avoid the crowds.",
+    "highlights": [
+      "Sunrise above the clouds",
+      "Sajek road jeep ride",
+      "Konglak hill viewpoint",
+      "Lushai village homestay evening"
+    ],
+    "tags": ["Clouds", "Sunrise", "Hills", "Homestay"],
+    "rating": 4.6,
+    "reviews": 1980,
+    "bestSeason": "October - March",
+    "priceLevel": 2,
+    "gradientIndex": 7,
+    "icon": "paragliding",
+    "latitude": 23.3833,
+    "longitude": 92.2937,
+    "photo": "bandarban",
+    "attractions": [
+      {"name": "Konglak Hill", "category": "Hill", "distanceKm": 3.0, "latitude": 23.3900, "longitude": 92.3000, "summary": "Highest viewpoint over the valley"},
+      {"name": "Ruilui Para", "category": "Village", "distanceKm": 5.0, "latitude": 23.3700, "longitude": 92.2800, "summary": "Lushai village with homestays"},
+      {"name": "Helipad Sunset Point", "category": "Hill", "distanceKm": 1.5, "latitude": 23.3850, "longitude": 92.2900, "summary": "Wide lawn above the cloud line"}
+    ],
+    "restaurants": [
+      {"name": "Cloud Cafe", "cuisine": "Bangladeshi", "dish": "Chicken BBQ", "avgCost": 350, "rating": 4.1, "summary": "Terrace cafe facing the valley"},
+      {"name": "Sajek Homestay Kitchen", "cuisine": "Indigenous", "dish": "Bamboo chicken", "avgCost": 300, "rating": 4.4, "summary": "Home-cooked meals with the family"}
+    ],
+    "accommodations": [
+      {"name": "Sajek Resort", "type": "Resort", "pricePerNight": 4500, "rating": 4.2, "summary": "Cottages on the ridge with valley views"},
+      {"name": "Ruilui Para Homestay", "type": "Homestay", "pricePerNight": 2200, "rating": 4.5, "summary": "Basic rooms and home cooking"}
+    ],
+    "transport": [
+      {"mode": "Bus + jeep", "origin": "Dhaka to Khagrachhari", "durationHours": 13.0, "cost": 2500, "bestFor": "The standard route", "note": "Overnight bus then a shared jeep up the Sajek road."},
+      {"mode": "Flight + jeep", "origin": "Dhaka to Chattogram", "durationHours": 8.0, "cost": 7500, "bestFor": "Saving time", "note": "Fly, drive to Khagrachhari, then take a jeep."},
+      {"mode": "Jeep", "origin": "Khagrachhari", "durationHours": 2.5, "cost": 1500, "bestFor": "Hill road views", "note": "Shared jeeps leave in the morning; private hires cost more."}
+    ],
+    "budget": {"transport": 2000, "accommodation": 3500, "food": 1300, "activities": 1200}
+  },
+  {
+    "id": "sitakunda",
+    "name": "Sitakunda",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Nature",
+    "summary": "Waterfalls and a hilltop temple within a day of Chattogram city.",
+    "description": "The Chandranath hills above Sitakunda hide small waterfalls and a centuries-old Shiva temple. It is a sweaty, rewarding day trip from Chattogram, best just after the monsoon.",
+    "highlights": [
+      "Chandranath Temple hill climb",
+      "Sitakunda Eco Park waterfalls",
+      "Gittusing hill stream",
+      "Views over the Chattogram plain"
+    ],
+    "tags": ["Waterfalls", "Temples", "Hiking", "Day trip"],
+    "rating": 4.2,
+    "reviews": 640,
+    "bestSeason": "June - February",
+    "priceLevel": 1,
+    "gradientIndex": 5,
+    "icon": "water",
+    "latitude": 22.6120,
+    "longitude": 91.6667,
+    "photo": "waterfall",
+    "attractions": [
+      {"name": "Chandranath Temple", "category": "Heritage", "distanceKm": 3.0, "latitude": 22.6200, "longitude": 91.6700, "summary": "Hilltop Shiva temple with a stair climb"},
+      {"name": "Eco Park Waterfalls", "category": "Waterfall", "distanceKm": 5.0, "latitude": 22.6000, "longitude": 91.6800, "summary": "Small cascades below the park"},
+      {"name": "Gittusing Stream", "category": "Nature", "distanceKm": 6.0, "latitude": 22.5950, "longitude": 91.6900, "summary": "Shallow stream for a cool dip"}
+    ],
+    "restaurants": [
+      {"name": "Sitakunda Bazar Kitchen", "cuisine": "Bangladeshi", "dish": "Beef bhuna", "avgCost": 250, "rating": 4.0, "summary": "Quick local lunch near the bus stand"},
+      {"name": "Eco Park Cafe", "cuisine": "Bangladeshi", "dish": "Chicken rice", "avgCost": 300, "rating": 3.9, "summary": "Snacks and drinks at the park entrance"}
+    ],
+    "accommodations": [
+      {"name": "Sitakunda Highway Hotel", "type": "Hotel", "pricePerNight": 1800, "rating": 3.8, "summary": "Basic rooms near the highway"},
+      {"name": "Chattogram City Hotel", "type": "Hotel", "pricePerNight": 3500, "rating": 4.2, "summary": "Stay in the city and day trip"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Chattogram", "durationHours": 0.8, "cost": 60, "bestFor": "Cheap and quick", "note": "Local trains stop at Sitakunda station."},
+      {"mode": "Bus", "origin": "Chattogram", "durationHours": 1.0, "cost": 80, "bestFor": "Frequent departures", "note": "Dhaka-Chattogram highway buses stop at the bazaar."},
+      {"mode": "CNG", "origin": "Sitakunda town", "durationHours": 0.4, "cost": 300, "bestFor": "Reaching the trailhead", "note": "Agree the fare before you set off."}
+    ],
+    "budget": {"transport": 800, "accommodation": 1800, "food": 800, "activities": 400}
+  },
+  {
+    "id": "patenga",
+    "name": "Patenga Sea Beach",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Beach",
+    "summary": "Chattogram's city beach, where ships and sunsets share the horizon.",
+    "description": "Patenga sits at the mouth of the Karnaphuli, with planes overhead, cargo ships offshore and a breezy promenade. It is not the prettiest beach in the country, but it is the easiest.",
+    "highlights": [
+      "Sunset over the Bay of Bengal",
+      "Ships entering the Karnaphuli",
+      "Foy's Lake nearby",
+      "Street food along the promenade"
+    ],
+    "tags": ["Beach", "Sunset", "City", "Street food"],
+    "rating": 4.0,
+    "reviews": 980,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 2,
+    "icon": "beach_access",
+    "latitude": 22.2350,
+    "longitude": 91.7900,
+    "photo": "coxs-bazar",
+    "attractions": [
+      {"name": "Foy's Lake", "category": "Lake", "distanceKm": 9.0, "latitude": 22.3670, "longitude": 91.7900, "summary": "Hillside lake and amusement park"},
+      {"name": "Chattogram Port", "category": "City", "distanceKm": 4.0, "latitude": 22.2900, "longitude": 91.8000, "summary": "Busy river port with cargo ships"},
+      {"name": "Bhatiary Lake", "category": "Lake", "distanceKm": 14.0, "latitude": 22.4100, "longitude": 91.7600, "summary": "Quiet lake at the foot of the hills"}
+    ],
+    "restaurants": [
+      {"name": "Patenga Sea Food", "cuisine": "Seafood", "dish": "Fried fish and crab", "avgCost": 500, "rating": 4.1, "summary": "Casual seafood sheds by the water"},
+      {"name": "Zaman Hotel", "cuisine": "Bangladeshi", "dish": "Mezban beef", "avgCost": 300, "rating": 4.4, "summary": "Chattogram's signature spicy beef"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Agrabad", "type": "Hotel", "pricePerNight": 4500, "rating": 4.3, "summary": "Business hotel in central Chattogram"},
+      {"name": "Patenga Guesthouse", "type": "Guesthouse", "pricePerNight": 2200, "rating": 3.9, "summary": "Simple rooms near the beach"}
+    ],
+    "transport": [
+      {"mode": "Rideshare car", "origin": "Chattogram city", "durationHours": 0.5, "cost": 400, "bestFor": "Direct and easy", "note": "20 minutes from Agrabad outside rush hour."},
+      {"mode": "Bus", "origin": "Chattogram (Bahaddarhat)", "durationHours": 0.7, "cost": 30, "bestFor": "Budget travel", "note": "Local buses run to Patenga every few minutes."},
+      {"mode": "CNG", "origin": "Chattogram city", "durationHours": 0.5, "cost": 250, "bestFor": "Short hops", "note": "Agree the fare in advance."}
+    ],
+    "budget": {"transport": 700, "accommodation": 2200, "food": 900, "activities": 400}
+  },
+  {
+    "id": "nijhum-dwip",
+    "name": "Nijhum Dwip",
+    "country": "Bangladesh",
+    "region": "Chattogram",
+    "category": "Wildlife",
+    "summary": "A remote island of deer, mangroves and empty beaches in the Meghna estuary.",
+    "description": "Nijhum Dwip is a slow, wind-beaten island where spotted deer wander between mangrove plantations and the beach. Reaching it takes a full day from Dhaka, which keeps the crowds away.",
+    "highlights": [
+      "Spotted deer at dusk",
+      "Mangrove plantation walks",
+      "Empty Bay of Bengal beach",
+      "Fisher village life at Namar Bazar"
+    ],
+    "tags": ["Wildlife", "Island", "Offbeat", "Birdwatching"],
+    "rating": 4.4,
+    "reviews": 420,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 3,
+    "icon": "forest",
+    "latitude": 22.0500,
+    "longitude": 91.0000,
+    "photo": "sundarbans",
+    "attractions": [
+      {"name": "Deer Sanctuary", "category": "Wildlife", "distanceKm": 2.0, "latitude": 22.0600, "longitude": 91.0000, "summary": "Herds of spotted deer in the mangroves"},
+      {"name": "Nijhum Beach", "category": "Beach", "distanceKm": 3.0, "latitude": 22.0300, "longitude": 90.9900, "summary": "Windswept sand at the edge of the bay"},
+      {"name": "Namar Bazar", "category": "Village", "distanceKm": 6.0, "latitude": 22.0800, "longitude": 91.0100, "summary": "Jetty village with fishing boats"}
+    ],
+    "restaurants": [
+      {"name": "Namar Bazar Kitchen", "cuisine": "Bangladeshi", "dish": "Fresh hilsa", "avgCost": 300, "rating": 4.1, "summary": "Fisher village eatery"},
+      {"name": "Island Tea Stall", "cuisine": "Snacks", "dish": "Puri and tea", "avgCost": 80, "rating": 3.9, "summary": "Early breakfast before the boat"}
+    ],
+    "accommodations": [
+      {"name": "Nijhum Rest House", "type": "Guesthouse", "pricePerNight": 1500, "rating": 3.6, "summary": "Basic government rest house"},
+      {"name": "Namar Bazar Homestay", "type": "Homestay", "pricePerNight": 1200, "rating": 3.8, "summary": "Family rooms near the jetty"}
+    ],
+    "transport": [
+      {"mode": "Bus + boat", "origin": "Dhaka to Bhola", "durationHours": 10.0, "cost": 1200, "bestFor": "Budget travel", "note": "Bus to Bhola, then a local launch to Nijhum Dwip."},
+      {"mode": "Launch", "origin": "Bhola", "durationHours": 3.0, "cost": 300, "bestFor": "Island arrival", "note": "Boats are infrequent; check timings the day before."},
+      {"mode": "Motorcycle", "origin": "Nijhum jetty", "durationHours": 0.5, "cost": 300, "bestFor": "Getting around the island", "note": "Hire a bike with a local rider."}
+    ],
+    "budget": {"transport": 1800, "accommodation": 2500, "food": 1100, "activities": 900}
+  },
+  {
+    "id": "sylhet",
+    "name": "Sylhet",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "City",
+    "summary": "Tea gardens, Sufi shrines and greenery on every road out of town.",
+    "description": "Sylhet is the gateway to the tea country, with the shrine of Hazrat Shah Jalal at its centre and rolling gardens all around. Use it as a base for Jaflong, Ratargul and Srimangal.",
+    "highlights": [
+      "Hazrat Shah Jalal shrine",
+      "Malnichhara tea garden walk",
+      "Sylheti beef and shatkora curry",
+      "Day trips to Jaflong and Ratargul"
+    ],
+    "tags": ["Tea", "Shrines", "Food", "Nature"],
+    "rating": 4.4,
+    "reviews": 1680,
+    "bestSeason": "October - March",
+    "priceLevel": 2,
+    "gradientIndex": 5,
+    "icon": "mosque",
+    "latitude": 24.8949,
+    "longitude": 91.8687,
+    "photo": "sylhet",
+    "attractions": [
+      {"name": "Hazrat Shah Jalal Shrine", "category": "Heritage", "distanceKm": 0.5, "latitude": 24.8960, "longitude": 91.8660, "summary": "Sufi shrine and mosque in the old town"},
+      {"name": "Shahi Eidgah", "category": "Heritage", "distanceKm": 1.5, "latitude": 24.8990, "longitude": 91.8710, "summary": "15th-century Mughal prayer ground"},
+      {"name": "Malnichhara Tea Garden", "category": "Nature", "distanceKm": 6.0, "latitude": 24.9200, "longitude": 91.8400, "summary": "Rolling tea rows at the edge of the city"}
+    ],
+    "restaurants": [
+      {"name": "Pansi Restaurant", "cuisine": "Sylheti", "dish": "Beef bhuna with shatkora", "avgCost": 400, "rating": 4.6, "summary": "The classic Sylheti dinner spot"},
+      {"name": "Kutum Bari", "cuisine": "Bangladeshi", "dish": "Fish thali and seven-layer tea", "avgCost": 350, "rating": 4.3, "summary": "Traditional food near the shrine"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Grand Sylhet", "type": "Hotel", "pricePerNight": 5500, "rating": 4.4, "summary": "Comfortable base near the airport road"},
+      {"name": "Nirvana Inn", "type": "Hotel", "pricePerNight": 3800, "rating": 4.2, "summary": "Central hotel with a garden"}
+    ],
+    "transport": [
+      {"mode": "Flight", "origin": "Dhaka", "durationHours": 1.0, "cost": 4500, "bestFor": "Fastest option", "note": "Osmani airport is 15 minutes from the city centre."},
+      {"mode": "Bus", "origin": "Dhaka (Sayedabad)", "durationHours": 7.0, "cost": 900, "bestFor": "Budget travel", "note": "Night coaches leave until late evening."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 7.0, "cost": 600, "bestFor": "Scenic comfort", "note": "The Parabat Express runs in the morning."}
+    ],
+    "budget": {"transport": 1500, "accommodation": 3000, "food": 1100, "activities": 700}
+  },
+  {
+    "id": "srimangal",
+    "name": "Srimangal",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Nature",
+    "summary": "The tea capital, where estates roll into rainforest and lemon groves.",
+    "description": "Srimangal produces most of Bangladesh's tea, and the estates, Lawachara rainforest and Baikka Beel wetland are all within half an hour. Rent a bicycle and go slowly.",
+    "highlights": [
+      "Tea estate walk and factory tour",
+      "Seven-layer tea at Nilkantha",
+      "Lawachara rainforest trail",
+      "Baikka Beel birdwatching"
+    ],
+    "tags": ["Tea", "Rainforest", "Birdwatching", "Cycling"],
+    "rating": 4.6,
+    "reviews": 1490,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 5,
+    "icon": "park",
+    "latitude": 24.3065,
+    "longitude": 91.7296,
+    "photo": "srimangal",
+    "attractions": [
+      {"name": "Finlay Tea Estate", "category": "Nature", "distanceKm": 3.0, "latitude": 24.3200, "longitude": 91.7400, "summary": "Hillside tea rows and a tasting room"},
+      {"name": "Lawachara National Park", "category": "Wildlife", "distanceKm": 10.0, "latitude": 24.3167, "longitude": 91.7833, "summary": "Rainforest trails and gibbons"},
+      {"name": "Baikka Beel", "category": "Nature", "distanceKm": 14.0, "latitude": 24.3500, "longitude": 91.8000, "summary": "Wetland bird sanctuary with a watchtower"}
+    ],
+    "restaurants": [
+      {"name": "Nilkantha Tea Cabin", "cuisine": "Tea", "dish": "Seven-layer tea", "avgCost": 120, "rating": 4.7, "summary": "The original layered tea experience"},
+      {"name": "Kutumbari Restaurant", "cuisine": "Bangladeshi", "dish": "Village chicken curry", "avgCost": 350, "rating": 4.2, "summary": "Quiet garden restaurant"}
+    ],
+    "accommodations": [
+      {"name": "Grand Sultan Tea Resort", "type": "Resort", "pricePerNight": 8500, "rating": 4.5, "summary": "Luxury resort inside a tea estate"},
+      {"name": "Tea Garden Guesthouse", "type": "Guesthouse", "pricePerNight": 2200, "rating": 4.0, "summary": "Simple rooms among the bushes"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 4.0, "cost": 400, "bestFor": "Comfortable and fast", "note": "Parabat Express stops at Srimangal in the morning."},
+      {"mode": "Bus", "origin": "Dhaka (Sayedabad)", "durationHours": 5.0, "cost": 700, "bestFor": "Budget travel", "note": "Take a Sylhet-bound coach and get down at Srimangal."},
+      {"mode": "Rideshare car", "origin": "Dhaka", "durationHours": 4.0, "cost": 6000, "bestFor": "Groups", "note": "Split the fare and stop where you like."}
+    ],
+    "budget": {"transport": 1400, "accommodation": 2500, "food": 1000, "activities": 700}
+  },
+  {
+    "id": "ratargul",
+    "name": "Ratargul Swamp Forest",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Nature",
+    "summary": "A flooded forest you explore by narrow wooden boat.",
+    "description": "Ratargul is a freshwater swamp forest where trees rise straight out of the water. A small boat glides through the channels, best in the monsoon when the water is high and green.",
+    "highlights": [
+      "Boat ride through flooded trees",
+      "Chenger Khal channel",
+      "Monsoon green season",
+      "Village tea stalls at the entrance"
+    ],
+    "tags": ["Boat", "Forest", "Monsoon", "Photography"],
+    "rating": 4.5,
+    "reviews": 1120,
+    "bestSeason": "June - October",
+    "priceLevel": 1,
+    "gradientIndex": 5,
+    "icon": "forest",
+    "latitude": 24.9667,
+    "longitude": 91.9333,
+    "photo": "sundarbans",
+    "attractions": [
+      {"name": "Swamp Boat Trail", "category": "Nature", "distanceKm": 0.5, "latitude": 24.9680, "longitude": 91.9350, "summary": "Narrow channels between flooded trees"},
+      {"name": "Chenger Khal", "category": "Nature", "distanceKm": 3.0, "latitude": 24.9500, "longitude": 91.9200, "summary": "Quiet canal with lily pads"},
+      {"name": "Gowainghat Riverside", "category": "Nature", "distanceKm": 12.0, "latitude": 25.0000, "longitude": 91.9000, "summary": "Riverbank views towards the hills"}
+    ],
+    "restaurants": [
+      {"name": "Ratargul Boat Ghat Kitchen", "cuisine": "Bangladeshi", "dish": "River fish fry", "avgCost": 250, "rating": 4.0, "summary": "Simple food at the boat landing"},
+      {"name": "Sylhet City Restaurant", "cuisine": "Sylheti", "dish": "Beef bhuna", "avgCost": 350, "rating": 4.3, "summary": "Back in town for a proper dinner"}
+    ],
+    "accommodations": [
+      {"name": "Ratargul Eco Cottage", "type": "Cottage", "pricePerNight": 2000, "rating": 3.9, "summary": "Basic cottages near the forest"},
+      {"name": "Hotel Grand Sylhet", "type": "Hotel", "pricePerNight": 5500, "rating": 4.4, "summary": "Comfortable base an hour away"}
+    ],
+    "transport": [
+      {"mode": "Bus + CNG", "origin": "Dhaka to Sylhet", "durationHours": 8.0, "cost": 1200, "bestFor": "Budget travel", "note": "Coach to Sylhet then a 1 hour CNG ride."},
+      {"mode": "Flight + car", "origin": "Dhaka to Sylhet", "durationHours": 2.5, "cost": 5500, "bestFor": "Saving time", "note": "Fly to Sylhet and hire a car for the day."},
+      {"mode": "Boat", "origin": "Ratargul ghat", "durationHours": 1.0, "cost": 500, "bestFor": "The forest itself", "note": "Small boats seat four; agree the route first."}
+    ],
+    "budget": {"transport": 1200, "accommodation": 2200, "food": 900, "activities": 600}
+  },
+  {
+    "id": "bichnakandi",
+    "name": "Bichnakandi",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Nature",
+    "summary": "A clear river running between stone hills on the Meghalaya border.",
+    "description": "Bichnakandi's river is shallow, clear and cold, cutting through boulders at the foot of the Indian hills. It is a half-day trip from Sylhet, best on a weekday morning.",
+    "highlights": [
+      "Wade the clear river over stones",
+      "Hill views on the border",
+      "Local stone quarry scenery",
+      "Picnic on the riverbank"
+    ],
+    "tags": ["River", "Hills", "Picnic", "Day trip"],
+    "rating": 4.4,
+    "reviews": 720,
+    "bestSeason": "November - March",
+    "priceLevel": 1,
+    "gradientIndex": 3,
+    "icon": "water",
+    "latitude": 25.1500,
+    "longitude": 91.9167,
+    "photo": "waterfall",
+    "attractions": [
+      {"name": "Bichnakandi River Point", "category": "Nature", "distanceKm": 0.5, "latitude": 25.1500, "longitude": 91.9167, "summary": "Shallow clear water over flat stones"},
+      {"name": "Bholaganj Stone Quarry", "category": "Nature", "distanceKm": 6.0, "latitude": 25.1600, "longitude": 91.8800, "summary": "Working quarry beside the river"},
+      {"name": "Sari River Ghat", "category": "Nature", "distanceKm": 10.0, "latitude": 25.1200, "longitude": 91.9000, "summary": "Quiet bend for a picnic"}
+    ],
+    "restaurants": [
+      {"name": "Bichnakandi Food Stall", "cuisine": "Bangladeshi", "dish": "Grilled chicken", "avgCost": 250, "rating": 3.9, "summary": "Snacks by the parking area"},
+      {"name": "Sylhet City Restaurant", "cuisine": "Sylheti", "dish": "Shatkora beef", "avgCost": 350, "rating": 4.3, "summary": "Lunch on the way back"}
+    ],
+    "accommodations": [
+      {"name": "Bichnakandi Riverside Cottage", "type": "Cottage", "pricePerNight": 2200, "rating": 3.8, "summary": "Simple rooms above the river"},
+      {"name": "Hotel Grand Sylhet", "type": "Hotel", "pricePerNight": 5500, "rating": 4.4, "summary": "Reliable base in Sylhet city"}
+    ],
+    "transport": [
+      {"mode": "Flight + car", "origin": "Dhaka to Sylhet", "durationHours": 3.0, "cost": 6000, "bestFor": "Short trips", "note": "Fly, then hire a car for the 1.5 hour drive."},
+      {"mode": "Bus + CNG", "origin": "Dhaka to Sylhet", "durationHours": 9.0, "cost": 1300, "bestFor": "Budget travel", "note": "Coach to Sylhet then CNG to the river."},
+      {"mode": "Rideshare car", "origin": "Sylhet", "durationHours": 1.5, "cost": 1800, "bestFor": "Families", "note": "A round trip is easier than finding transport back."}
+    ],
+    "budget": {"transport": 1500, "accommodation": 2000, "food": 900, "activities": 700}
+  },
+  {
+    "id": "jaflong",
+    "name": "Jaflong",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Nature",
+    "summary": "Stone-strewn river and waterfall views at the foot of the Meghalaya hills.",
+    "description": "Jaflong sits where the Piyain river leaves the Indian hills, with stone collection, small waterfalls and tea gardens along the way. It is the classic Sylhet day trip.",
+    "highlights": [
+      "Piyain river and stone beds",
+      "Jaflong zero point views",
+      "Tea garden stops on the road",
+      "Fresh river fish lunch"
+    ],
+    "tags": ["River", "Waterfall", "Tea", "Day trip"],
+    "rating": 4.3,
+    "reviews": 1340,
+    "bestSeason": "November - March",
+    "priceLevel": 1,
+    "gradientIndex": 5,
+    "icon": "water",
+    "latitude": 25.1667,
+    "longitude": 91.9833,
+    "photo": "waterfall",
+    "attractions": [
+      {"name": "Piyain River Point", "category": "Nature", "distanceKm": 0.5, "latitude": 25.1667, "longitude": 91.9833, "summary": "Wide river bed below the hills"},
+      {"name": "Jaflong Tea Garden", "category": "Nature", "distanceKm": 2.0, "latitude": 25.1500, "longitude": 91.9700, "summary": "Small estate beside the road"},
+      {"name": "Bholaganj", "category": "Nature", "distanceKm": 8.0, "latitude": 25.1600, "longitude": 91.8800, "summary": "Stone quarry and river crossing"}
+    ],
+    "restaurants": [
+      {"name": "Jaflong River View Restaurant", "cuisine": "Bangladeshi", "dish": "River fish fry", "avgCost": 300, "rating": 4.0, "summary": "Basic restaurant facing the water"},
+      {"name": "Tea Garden Cafe", "cuisine": "Snacks", "dish": "Tea and paratha", "avgCost": 120, "rating": 4.1, "summary": "Roadside stop among the bushes"}
+    ],
+    "accommodations": [
+      {"name": "Jaflong Guesthouse", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.7, "summary": "Simple rooms near the river"},
+      {"name": "Hotel Grand Sylhet", "type": "Hotel", "pricePerNight": 5500, "rating": 4.4, "summary": "Comfortable base an hour away"}
+    ],
+    "transport": [
+      {"mode": "Bus + CNG", "origin": "Dhaka to Sylhet", "durationHours": 9.0, "cost": 1300, "bestFor": "Budget travel", "note": "Coach to Sylhet, then a 1.5 hour CNG ride."},
+      {"mode": "Flight + car", "origin": "Dhaka to Sylhet", "durationHours": 3.0, "cost": 6000, "bestFor": "Saving time", "note": "Fly to Sylhet and hire a car."},
+      {"mode": "Rideshare car", "origin": "Sylhet", "durationHours": 1.5, "cost": 2000, "bestFor": "Groups", "note": "Round trips are easier; transport back is scarce after dark."}
+    ],
+    "budget": {"transport": 1400, "accommodation": 2200, "food": 900, "activities": 600}
+  },
+  {
+    "id": "lawachara",
+    "name": "Lawachara National Park",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Wildlife",
+    "summary": "Rainforest trails where gibbons call above the tea estates.",
+    "description": "Lawachara protects a patch of evergreen rainforest with hiking trails and a reintroduced population of hoolock gibbons. A guide is required and makes the walk far better.",
+    "highlights": [
+      "Gibbon spotting at dawn",
+      "Guided forest trail",
+      "Khasia village inside the park",
+      "Tea estate walk afterwards"
+    ],
+    "tags": ["Wildlife", "Forest", "Hiking", "Birdwatching"],
+    "rating": 4.5,
+    "reviews": 890,
+    "bestSeason": "November - March",
+    "priceLevel": 1,
+    "gradientIndex": 5,
+    "icon": "forest",
+    "latitude": 24.3167,
+    "longitude": 91.7833,
+    "photo": "sundarbans",
+    "attractions": [
+      {"name": "Gibbon Trail", "category": "Wildlife", "distanceKm": 1.0, "latitude": 24.3200, "longitude": 91.7860, "summary": "Main forest path with hoolock gibbons"},
+      {"name": "Khasia Village", "category": "Village", "distanceKm": 2.0, "latitude": 24.3100, "longitude": 91.7900, "summary": "Betel-leaf gardens inside the forest"},
+      {"name": "Finlay Tea Estate", "category": "Nature", "distanceKm": 5.0, "latitude": 24.3200, "longitude": 91.7400, "summary": "Tea rows next to the park"}
+    ],
+    "restaurants": [
+      {"name": "Lawachara Forest Cafe", "cuisine": "Bangladeshi", "dish": "Chicken rice", "avgCost": 250, "rating": 3.9, "summary": "Snacks at the park entrance"},
+      {"name": "Kutumbari Restaurant", "cuisine": "Bangladeshi", "dish": "Village chicken curry", "avgCost": 350, "rating": 4.2, "summary": "Garden lunch nearby"}
+    ],
+    "accommodations": [
+      {"name": "Lawachara Eco Cottage", "type": "Cottage", "pricePerNight": 2500, "rating": 4.0, "summary": "Rustic cabins at the forest edge"},
+      {"name": "Grand Sultan Tea Resort", "type": "Resort", "pricePerNight": 8500, "rating": 4.5, "summary": "Luxury stay in the tea estate"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 4.0, "cost": 400, "bestFor": "Comfortable", "note": "Get off at Srimangal, then a short CNG ride."},
+      {"mode": "Bus", "origin": "Dhaka (Sayedabad)", "durationHours": 5.0, "cost": 700, "bestFor": "Budget travel", "note": "Sylhet coaches stop at Srimangal."},
+      {"mode": "CNG", "origin": "Srimangal", "durationHours": 0.5, "cost": 400, "bestFor": "Reaching the trailhead", "note": "Guides can arrange the return trip."}
+    ],
+    "budget": {"transport": 1200, "accommodation": 2000, "food": 900, "activities": 500}
+  },
+  {
+    "id": "madhabkunda",
+    "name": "Madhabkunda Waterfall",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Nature",
+    "summary": "Sylhet's biggest waterfall, a cool curtain of water in the tea hills.",
+    "description": "Madhabkunda drops 200 feet into a pool ringed by tea gardens near Moulvibazar. It is a popular family stop, so arrive early and take the stairs down slowly.",
+    "highlights": [
+      "200-foot waterfall plunge pool",
+      "Stairs down through the tea garden",
+      "Picnic lawns at the top",
+      "Nearby tea estate stalls"
+    ],
+    "tags": ["Waterfall", "Tea", "Family", "Day trip"],
+    "rating": 4.4,
+    "reviews": 1080,
+    "bestSeason": "June - February",
+    "priceLevel": 1,
+    "gradientIndex": 4,
+    "icon": "water",
+    "latitude": 24.3167,
+    "longitude": 91.8667,
+    "photo": "waterfall",
+    "attractions": [
+      {"name": "Madhabkunda Falls", "category": "Waterfall", "distanceKm": 0.2, "latitude": 24.3167, "longitude": 91.8667, "summary": "Tall cascade into a rocky pool"},
+      {"name": "Madhabkunda Tea Garden", "category": "Nature", "distanceKm": 1.0, "latitude": 24.3200, "longitude": 91.8700, "summary": "Tea rows around the falls"},
+      {"name": "Patharia Hill", "category": "Hill", "distanceKm": 12.0, "latitude": 24.2500, "longitude": 91.8500, "summary": "Forest hill on the Indian border"}
+    ],
+    "restaurants": [
+      {"name": "Madhabkunda Restaurant", "cuisine": "Bangladeshi", "dish": "Chicken curry and rice", "avgCost": 300, "rating": 3.9, "summary": "Simple lunch at the entrance"},
+      {"name": "Tea Stall", "cuisine": "Snacks", "dish": "Tea and samosa", "avgCost": 80, "rating": 4.1, "summary": "Hot tea after the climb back up"}
+    ],
+    "accommodations": [
+      {"name": "Parjatan Rest House", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.7, "summary": "Government rooms near the falls"},
+      {"name": "Grand Sultan Tea Resort", "type": "Resort", "pricePerNight": 8500, "rating": 4.5, "summary": "Comfortable base an hour away"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 4.5, "cost": 450, "bestFor": "Comfortable", "note": "Get off at Srimangal or Moulvibazar and take a CNG."},
+      {"mode": "Bus", "origin": "Dhaka (Sayedabad)", "durationHours": 6.0, "cost": 800, "bestFor": "Budget travel", "note": "Take a Sylhet coach and get down at Barlekha road."},
+      {"mode": "CNG", "origin": "Moulvibazar", "durationHours": 0.8, "cost": 500, "bestFor": "Last stretch", "note": "Agree the fare for the round trip."}
+    ],
+    "budget": {"transport": 1300, "accommodation": 2000, "food": 900, "activities": 500}
+  },
+  {
+    "id": "lalakhal",
+    "name": "Lalakhal",
+    "country": "Bangladesh",
+    "region": "Sylhet",
+    "category": "Nature",
+    "summary": "A river so green it looks painted, best seen from a wooden boat.",
+    "description": "Lalakhal's water shifts from emerald to deep blue as it leaves the hills near Jaintapur. Hire a boat for a couple of hours and stop at the tea gardens on the bank.",
+    "highlights": [
+      "Boat ride on emerald water",
+      "Riverside tea gardens",
+      "Quiet swimming spots",
+      "Border hills on the horizon"
+    ],
+    "tags": ["River", "Boats", "Tea", "Swimming"],
+    "rating": 4.5,
+    "reviews": 830,
+    "bestSeason": "November - March",
+    "priceLevel": 1,
+    "gradientIndex": 7,
+    "icon": "water",
+    "latitude": 25.0500,
+    "longitude": 91.9833,
+    "photo": "lake",
+    "attractions": [
+      {"name": "Lalakhal Boat Ghat", "category": "Nature", "distanceKm": 0.3, "latitude": 25.0500, "longitude": 91.9833, "summary": "Start point for river boats"},
+      {"name": "Lalakhal Tea Estate", "category": "Nature", "distanceKm": 1.5, "latitude": 25.0450, "longitude": 91.9750, "summary": "Tea garden on the riverbank"},
+      {"name": "Shari River", "category": "Nature", "distanceKm": 5.0, "latitude": 25.0300, "longitude": 92.0000, "summary": "Wider stretch of green water"}
+    ],
+    "restaurants": [
+      {"name": "Lalakhal Boat Ghat Cafe", "cuisine": "Bangladeshi", "dish": "Fish fry", "avgCost": 250, "rating": 3.9, "summary": "Snacks before boarding"},
+      {"name": "Sylhet City Restaurant", "cuisine": "Sylheti", "dish": "Shatkora beef", "avgCost": 350, "rating": 4.3, "summary": "Proper dinner back in town"}
+    ],
+    "accommodations": [
+      {"name": "Lalakhal Riverside Cottage", "type": "Cottage", "pricePerNight": 2200, "rating": 3.9, "summary": "Rooms facing the river"},
+      {"name": "Hotel Grand Sylhet", "type": "Hotel", "pricePerNight": 5500, "rating": 4.4, "summary": "Comfortable city base"}
+    ],
+    "transport": [
+      {"mode": "Flight + car", "origin": "Dhaka to Sylhet", "durationHours": 2.5, "cost": 5500, "bestFor": "Saving time", "note": "Fly to Sylhet, then 1 hour by car to Jaintapur."},
+      {"mode": "Bus + CNG", "origin": "Dhaka to Sylhet", "durationHours": 8.0, "cost": 1200, "bestFor": "Budget travel", "note": "Coach to Sylhet then CNG to the boat ghat."},
+      {"mode": "Boat", "origin": "Lalakhal ghat", "durationHours": 2.0, "cost": 800, "bestFor": "The green water", "note": "Boats seat six to ten; negotiate the route first."}
+    ],
+    "budget": {"transport": 1400, "accommodation": 2200, "food": 900, "activities": 600}
+  },
+  {
+    "id": "sundarbans",
+    "name": "Sundarbans",
+    "country": "Bangladesh",
+    "region": "Khulna",
+    "category": "Wildlife",
+    "summary": "The world's largest mangrove forest, home to tigers and tidal creeks.",
+    "description": "The Sundarbans is a maze of tidal waterways, mudflats and mangrove islands shared with India. Multi-day boat trips from Khulna are the only way in, and they are unforgettable.",
+    "highlights": [
+      "Boat safari through tidal creeks",
+      "Kotka wildlife watchtower",
+      "Jamtala mangrove walk",
+      "Village life on the forest edge"
+    ],
+    "tags": ["Wildlife", "Mangrove", "Boat safari", "Adventure"],
+    "rating": 4.8,
+    "reviews": 1870,
+    "bestSeason": "November - February",
+    "priceLevel": 3,
+    "gradientIndex": 3,
+    "icon": "forest",
+    "latitude": 21.9497,
+    "longitude": 89.1833,
+    "photo": "sundarbans",
+    "attractions": [
+      {"name": "Kotka Beach", "category": "Wildlife", "distanceKm": 60.0, "latitude": 21.8300, "longitude": 89.7500, "summary": "Forest camp with a tiger watchtower"},
+      {"name": "Jamtala", "category": "Wildlife", "distanceKm": 55.0, "latitude": 21.9000, "longitude": 89.6000, "summary": "Mangrove boardwalk and ranger station"},
+      {"name": "Hiron Point", "category": "Wildlife", "distanceKm": 70.0, "latitude": 21.7800, "longitude": 89.4700, "summary": "Estuary viewpoint for dolphins and deer"}
+    ],
+    "restaurants": [
+      {"name": "Boat Galley", "cuisine": "Bangladeshi", "dish": "Fresh river fish", "avgCost": 400, "rating": 4.0, "summary": "Meals cooked on the safari boat"},
+      {"name": "Khulna Riverside Restaurant", "cuisine": "Bangladeshi", "dish": "Chingri malai curry", "avgCost": 450, "rating": 4.2, "summary": "Prawn curry before or after the trip"}
+    ],
+    "accommodations": [
+      {"name": "Sundarbans Safari Boat", "type": "Boat", "pricePerNight": 9000, "rating": 4.4, "summary": "Overnight cabins on a liveaboard"},
+      {"name": "Kotka Forest Rest House", "type": "Guesthouse", "pricePerNight": 2500, "rating": 3.6, "summary": "Basic forest department rooms"}
+    ],
+    "transport": [
+      {"mode": "Bus + boat", "origin": "Dhaka to Khulna", "durationHours": 12.0, "cost": 2000, "bestFor": "The usual route", "note": "Overnight bus to Khulna, then a launch into the forest."},
+      {"mode": "Flight + boat", "origin": "Dhaka to Jessore", "durationHours": 7.0, "cost": 7000, "bestFor": "Saving time", "note": "Fly to Jessore, drive to Khulna, then board the boat."},
+      {"mode": "Tour boat", "origin": "Khulna", "durationHours": 3.0, "cost": 12000, "bestFor": "Multi-day safaris", "note": "Book a licensed 2-3 day tour; day trips barely reach the forest."}
+    ],
+    "budget": {"transport": 2500, "accommodation": 4000, "food": 1500, "activities": 2500}
+  },
+  {
+    "id": "khan-jahan-ali",
+    "name": "Khan Jahan Ali Shrine",
+    "country": "Bangladesh",
+    "region": "Khulna",
+    "category": "Heritage",
+    "summary": "A 15th-century Sufi shrine and the crocodiles of the Ghoradighi pond.",
+    "description": "Khan Jahan Ali settled Bagerhat in the 1400s, and his shrine and the crocodile-filled pond beside it remain a place of pilgrimage. Combine it with the Sixty Dome Mosque nearby.",
+    "highlights": [
+      "Khan Jahan Ali shrine complex",
+      "Crocodiles in the Ghoradighi pond",
+      "Bagerhat brick mosque lanes",
+      "Weekend pilgrimage atmosphere"
+    ],
+    "tags": ["Shrine", "Crocodiles", "History", "Pilgrimage"],
+    "rating": 4.3,
+    "reviews": 610,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "mosque",
+    "latitude": 22.8200,
+    "longitude": 89.5500,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Ghoradighi Pond", "category": "Wildlife", "distanceKm": 0.2, "latitude": 22.8210, "longitude": 89.5510, "summary": "Historic pond full of crocodiles"},
+      {"name": "Sixty Dome Mosque", "category": "Heritage", "distanceKm": 6.0, "latitude": 22.6740, "longitude": 89.7410, "summary": "UNESCO-listed mosque in Bagerhat"},
+      {"name": "Shat Gombuj Road", "category": "Heritage", "distanceKm": 5.0, "latitude": 22.6700, "longitude": 89.7300, "summary": "Lane of historic brick monuments"}
+    ],
+    "restaurants": [
+      {"name": "Bagerhat Biryani House", "cuisine": "Bangladeshi", "dish": "Mutton biryani", "avgCost": 250, "rating": 4.0, "summary": "Local lunch near the shrine"},
+      {"name": "Khulna Riverside Restaurant", "cuisine": "Bangladeshi", "dish": "Chingri curry", "avgCost": 450, "rating": 4.2, "summary": "Prawn curry back in Khulna"}
+    ],
+    "accommodations": [
+      {"name": "Bagerhat Guesthouse", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.7, "summary": "Simple rooms near the shrine"},
+      {"name": "Hotel Castle Salam", "type": "Hotel", "pricePerNight": 3800, "rating": 4.1, "summary": "Comfortable hotel in Khulna"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 6.0, "cost": 800, "bestFor": "Direct route", "note": "Buses to Khulna stop at Bagerhat on request."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 7.0, "cost": 500, "bestFor": "Comfortable", "note": "Take the Sundarban Express to Khulna, then a bus."},
+      {"mode": "Flight + car", "origin": "Dhaka to Jessore", "durationHours": 4.0, "cost": 5500, "bestFor": "Saving time", "note": "Fly to Jessore and drive 2 hours."}
+    ],
+    "budget": {"transport": 1200, "accommodation": 2500, "food": 900, "activities": 400}
+  },
+  {
+    "id": "sixty-dome-mosque",
+    "name": "Sixty Dome Mosque",
+    "country": "Bangladesh",
+    "region": "Khulna",
+    "category": "Heritage",
+    "summary": "The great brick mosque of Bagerhat and a UNESCO World Heritage site.",
+    "description": "Built in the 15th century, the Sixty Dome Mosque is the finest monument of the Bengal Sultanate, with thick brick arches and a forest of domes. Nearby stands the tomb of Khan Jahan Ali.",
+    "highlights": [
+      "Sixty domes and thick brick arches",
+      "UNESCO World Heritage monument",
+      "Khan Jahan Ali shrine nearby",
+      "Quiet morning light for photographs"
+    ],
+    "tags": ["UNESCO", "Mosque", "History", "Architecture"],
+    "rating": 4.7,
+    "reviews": 1240,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "mosque",
+    "latitude": 22.6740,
+    "longitude": 89.7410,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Khan Jahan Ali Shrine", "category": "Heritage", "distanceKm": 6.0, "latitude": 22.8200, "longitude": 89.5500, "summary": "Sufi shrine with a crocodile pond"},
+      {"name": "Shat Gombuj Mosque", "category": "Heritage", "distanceKm": 0.2, "latitude": 22.6740, "longitude": 89.7410, "summary": "The Sixty Dome Mosque itself"},
+      {"name": "Singair Mosque", "category": "Heritage", "distanceKm": 2.0, "latitude": 22.6800, "longitude": 89.7500, "summary": "Small Sultanate-era brick mosque"}
+    ],
+    "restaurants": [
+      {"name": "Bagerhat Biryani House", "cuisine": "Bangladeshi", "dish": "Mutton biryani", "avgCost": 250, "rating": 4.0, "summary": "Local lunch near the mosque"},
+      {"name": "Hotel Castle Salam Restaurant", "cuisine": "Bangladeshi", "dish": "Chingri malai curry", "avgCost": 450, "rating": 4.2, "summary": "Dinner back in Khulna"}
+    ],
+    "accommodations": [
+      {"name": "Bagerhat Guesthouse", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.7, "summary": "Basic rooms a short walk away"},
+      {"name": "Hotel Castle Salam", "type": "Hotel", "pricePerNight": 3800, "rating": 4.1, "summary": "Comfortable hotel in Khulna"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 6.0, "cost": 800, "bestFor": "Direct route", "note": "Ask the driver to stop at Bagerhat."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 7.0, "cost": 500, "bestFor": "Comfortable", "note": "Sundarban Express to Khulna, then local transport."},
+      {"mode": "Flight + car", "origin": "Dhaka to Jessore", "durationHours": 4.0, "cost": 5500, "bestFor": "Saving time", "note": "Fly to Jessore and drive 2 hours."}
+    ],
+    "budget": {"transport": 1100, "accommodation": 2200, "food": 900, "activities": 400}
+  },
+  {
+    "id": "kuakata",
+    "name": "Kuakata",
+    "country": "Bangladesh",
+    "region": "Barishal",
+    "category": "Beach",
+    "summary": "The beach where you can watch both sunrise and sunset over the sea.",
+    "description": "Kuakata faces south with the sea on two sides, so you get sunrise and sunset from the same sand. The beach is calm and family-friendly, with fishing villages and coconut groves behind it.",
+    "highlights": [
+      "Sunrise and sunset from one beach",
+      "Coconut grove walks",
+      "Fishing boats at Gangamati",
+      "Rakhine village culture"
+    ],
+    "tags": ["Beach", "Sunrise", "Sunset", "Family"],
+    "rating": 4.4,
+    "reviews": 1320,
+    "bestSeason": "November - February",
+    "priceLevel": 2,
+    "gradientIndex": 2,
+    "icon": "beach_access",
+    "latitude": 21.8170,
+    "longitude": 90.1200,
+    "photo": "coxs-bazar",
+    "attractions": [
+      {"name": "Gangamati Beach", "category": "Beach", "distanceKm": 5.0, "latitude": 21.8000, "longitude": 90.1000, "summary": "Quiet beach with fishing boats"},
+      {"name": "Lebur Chor", "category": "Beach", "distanceKm": 3.0, "latitude": 21.8100, "longitude": 90.1300, "summary": "Sand spit at the river mouth"},
+      {"name": "Kuakata Buddhist Temple", "category": "Heritage", "distanceKm": 1.5, "latitude": 21.8200, "longitude": 90.1150, "summary": "Rakhine community temple"}
+    ],
+    "restaurants": [
+      {"name": "Kuakata Sea Food Point", "cuisine": "Seafood", "dish": "Grilled fish", "avgCost": 500, "rating": 4.2, "summary": "Beachside seafood shacks"},
+      {"name": "Rakhine Kitchen", "cuisine": "Rakhine", "dish": "Coconut rice and fish", "avgCost": 300, "rating": 4.4, "summary": "Local Rakhine home cooking"}
+    ],
+    "accommodations": [
+      {"name": "Kuakata Grand Hotel", "type": "Hotel", "pricePerNight": 4000, "rating": 4.2, "summary": "Sea-view rooms near the beach"},
+      {"name": "Coconut Grove Cottages", "type": "Cottage", "pricePerNight": 2500, "rating": 4.0, "summary": "Cottages under the palms"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Arambagh)", "durationHours": 9.0, "cost": 1000, "bestFor": "Budget travel", "note": "Direct night coaches run to Kuakata."},
+      {"mode": "Launch", "origin": "Barishal", "durationHours": 6.0, "cost": 400, "bestFor": "River journey", "note": "Overnight launches from Barishal take about 6 hours."},
+      {"mode": "Rideshare car", "origin": "Barishal", "durationHours": 3.0, "cost": 3000, "bestFor": "Groups", "note": "Split the fare and stop at the river crossings."}
+    ],
+    "budget": {"transport": 1800, "accommodation": 3000, "food": 1200, "activities": 800}
+  },
+  {
+    "id": "floating-market",
+    "name": "Barishal Floating Market",
+    "country": "Bangladesh",
+    "region": "Barishal",
+    "category": "Nature",
+    "summary": "Vegetable boats and river life at one of the south's liveliest markets.",
+    "description": "Around Barishal, farmers sell guava, vegetables and betel leaf from wooden boats that crowd the river at dawn. Hire a boat early and watch the market form on the water.",
+    "highlights": [
+      "Dawn boat market on the river",
+      "Guava and betel-leaf boats",
+      "River cruise through villages",
+      "Fresh river fish breakfast"
+    ],
+    "tags": ["Market", "Boats", "River", "Photography"],
+    "rating": 4.4,
+    "reviews": 560,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 7,
+    "icon": "sailing",
+    "latitude": 22.7000,
+    "longitude": 90.3667,
+    "photo": "lake",
+    "attractions": [
+      {"name": "Bhurghata Floating Market", "category": "Market", "distanceKm": 8.0, "latitude": 22.6900, "longitude": 90.3800, "summary": "Vegetable boats at first light"},
+      {"name": "Sandhya River", "category": "Nature", "distanceKm": 2.0, "latitude": 22.7100, "longitude": 90.3600, "summary": "Wide river lined with villages"},
+      {"name": "Durga Sagar", "category": "Lake", "distanceKm": 12.0, "latitude": 22.7500, "longitude": 90.3300, "summary": "Large historic pond ringed by trees"}
+    ],
+    "restaurants": [
+      {"name": "River View Restaurant", "cuisine": "Bangladeshi", "dish": "River fish thali", "avgCost": 300, "rating": 4.1, "summary": "Lunch overlooking the water"},
+      {"name": "Barishal Sweets", "cuisine": "Desserts", "dish": "Rasmalai", "avgCost": 120, "rating": 4.3, "summary": "Sweet shop in the town centre"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Athena", "type": "Hotel", "pricePerNight": 3200, "rating": 4.1, "summary": "Central Barishal hotel"},
+      {"name": "River Guesthouse", "type": "Guesthouse", "pricePerNight": 2000, "rating": 3.8, "summary": "Simple rooms near the launch ghat"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Sayedabad)", "durationHours": 6.0, "cost": 700, "bestFor": "Budget travel", "note": "Frequent coaches cross the Padma."},
+      {"mode": "Launch", "origin": "Dhaka (Sadarghat)", "durationHours": 8.0, "cost": 600, "bestFor": "Overnight river trip", "note": "Night launches have cabins and a deck."},
+      {"mode": "Boat", "origin": "Barishal", "durationHours": 2.0, "cost": 700, "bestFor": "The market itself", "note": "Leave before dawn to catch the boats."}
+    ],
+    "budget": {"transport": 1300, "accommodation": 2500, "food": 1000, "activities": 700}
+  },
+  {
+    "id": "char-kukri-mukri",
+    "name": "Char Kukri Mukri",
+    "country": "Bangladesh",
+    "region": "Barishal",
+    "category": "Wildlife",
+    "summary": "A remote estuary island of deer, mangroves and bird-filled creeks.",
+    "description": "Char Kukri Mukri is a protected island in the Meghna estuary where spotted deer and wading birds live among mangrove plantations. Reaching it takes a bus, a launch and a lot of patience.",
+    "highlights": [
+      "Spotted deer in the mangrove",
+      "Migratory birds in winter",
+      "Village life on the estuary",
+      "Empty beaches at low tide"
+    ],
+    "tags": ["Wildlife", "Island", "Birdwatching", "Offbeat"],
+    "rating": 4.3,
+    "reviews": 310,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 3,
+    "icon": "forest",
+    "latitude": 22.0833,
+    "longitude": 90.6167,
+    "photo": "sundarbans",
+    "attractions": [
+      {"name": "Deer Mangrove Trail", "category": "Wildlife", "distanceKm": 1.5, "latitude": 22.0850, "longitude": 90.6180, "summary": "Mangrove paths with spotted deer"},
+      {"name": "Estuary Beach", "category": "Beach", "distanceKm": 2.5, "latitude": 22.0750, "longitude": 90.6100, "summary": "Wide sand at low tide"},
+      {"name": "Char Village", "category": "Village", "distanceKm": 1.0, "latitude": 22.0800, "longitude": 90.6200, "summary": "Fisher families and drying nets"}
+    ],
+    "restaurants": [
+      {"name": "Char Bazar Kitchen", "cuisine": "Bangladeshi", "dish": "Fresh fish curry", "avgCost": 250, "rating": 3.9, "summary": "Fisher village eatery"},
+      {"name": "Barishal River View", "cuisine": "Bangladeshi", "dish": "River fish thali", "avgCost": 300, "rating": 4.1, "summary": "Meal before the launch home"}
+    ],
+    "accommodations": [
+      {"name": "Char Rest House", "type": "Guesthouse", "pricePerNight": 1200, "rating": 3.5, "summary": "Basic forest rest house"},
+      {"name": "Hotel Athena", "type": "Hotel", "pricePerNight": 3200, "rating": 4.1, "summary": "Comfortable base in Barishal"}
+    ],
+    "transport": [
+      {"mode": "Bus + launch", "origin": "Dhaka to Barishal", "durationHours": 12.0, "cost": 1500, "bestFor": "Budget route", "note": "Bus to Barishal, then a launch towards Char Fasson."},
+      {"mode": "Launch", "origin": "Barishal", "durationHours": 4.0, "cost": 300, "bestFor": "Island arrival", "note": "Boats are infrequent; check the tide and timings."},
+      {"mode": "Motorcycle", "origin": "Char jetty", "durationHours": 0.5, "cost": 250, "bestFor": "Island trails", "note": "Local riders know the mangrove paths."}
+    ],
+    "budget": {"transport": 1600, "accommodation": 2500, "food": 1000, "activities": 800}
+  },
+  {
+    "id": "puthia",
+    "name": "Puthia Temple Complex",
+    "country": "Bangladesh",
+    "region": "Rajshahi",
+    "category": "Heritage",
+    "summary": "A cluster of terracotta temples and a rajbarI in a quiet village.",
+    "description": "Puthia holds the largest collection of historic temples in Bangladesh, with carved terracotta walls and a crumbling palace. It is a 30 minute drive from Rajshahi and makes an easy morning trip.",
+    "highlights": [
+      "Govinda Temple terracotta carvings",
+      "Puthia Rajbari palace",
+      "Shiva temple by the pond",
+      "Quiet village lanes"
+    ],
+    "tags": ["Temples", "Terracotta", "History", "Photography"],
+    "rating": 4.5,
+    "reviews": 720,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "temple_buddhist",
+    "latitude": 24.3667,
+    "longitude": 88.8500,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Govinda Temple", "category": "Heritage", "distanceKm": 0.2, "latitude": 24.3667, "longitude": 88.8500, "summary": "Terracotta temple with intricate panels"},
+      {"name": "Puthia Rajbari", "category": "Heritage", "distanceKm": 0.5, "latitude": 24.3680, "longitude": 88.8510, "summary": "Crumbling palace of the Puthia rajas"},
+      {"name": "Shiva Temple", "category": "Heritage", "distanceKm": 0.4, "latitude": 24.3650, "longitude": 88.8490, "summary": "Small temple beside the temple pond"}
+    ],
+    "restaurants": [
+      {"name": "Puthia Bazar Kitchen", "cuisine": "Bangladeshi", "dish": "Beef curry and rice", "avgCost": 250, "rating": 4.0, "summary": "Simple lunch near the complex"},
+      {"name": "Rajshahi Sweets", "cuisine": "Desserts", "dish": "Rajshahi sandesh", "avgCost": 100, "rating": 4.3, "summary": "Sweet stop on the drive back"}
+    ],
+    "accommodations": [
+      {"name": "Puthia Guesthouse", "type": "Guesthouse", "pricePerNight": 1600, "rating": 3.7, "summary": "Basic rooms in the village"},
+      {"name": "Hotel Mukta", "type": "Hotel", "pricePerNight": 3000, "rating": 4.0, "summary": "Comfortable stay in Rajshahi city"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 6.0, "cost": 500, "bestFor": "Comfortable", "note": "Take a Rajshahi train then a short bus ride."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 6.5, "cost": 800, "bestFor": "Budget travel", "note": "Coaches run through the night to Rajshahi."},
+      {"mode": "Flight + car", "origin": "Dhaka to Rajshahi", "durationHours": 2.0, "cost": 5000, "bestFor": "Saving time", "note": "Fly to Rajshahi and drive 30 minutes."}
+    ],
+    "budget": {"transport": 1200, "accommodation": 2500, "food": 900, "activities": 400}
+  },
+  {
+    "id": "mahasthangarh",
+    "name": "Mahasthangarh",
+    "country": "Bangladesh",
+    "region": "Rajshahi",
+    "category": "Heritage",
+    "summary": "The oldest city site in Bangladesh, with ruins older than Rome's fall.",
+    "description": "Mahasthangarh was a walled city from the 3rd century BC, and its ramparts, mosque and museum sit above the Karatoya river near Bogura. Combine it with Gokul Medh and the famous Bogura yogurt.",
+    "highlights": [
+      "Ancient city ramparts",
+      "Mahasthangarh museum",
+      "Gokul Medh stepped mound",
+      "Bogura misti doi tasting"
+    ],
+    "tags": ["Archaeology", "History", "Museum", "Day trip"],
+    "rating": 4.4,
+    "reviews": 640,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "castle",
+    "latitude": 24.9600,
+    "longitude": 89.3400,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Gokul Medh", "category": "Heritage", "distanceKm": 12.0, "latitude": 24.9000, "longitude": 89.3500, "summary": "Stepped brick mound in the fields"},
+      {"name": "Mahasthangarh Museum", "category": "Museum", "distanceKm": 0.5, "latitude": 24.9610, "longitude": 89.3410, "summary": "Sculptures and coins from the ancient city"},
+      {"name": "Behular Bashor Ghor", "category": "Heritage", "distanceKm": 4.0, "latitude": 24.9400, "longitude": 89.3300, "summary": "Legendary riverbank site of Behula"}
+    ],
+    "restaurants": [
+      {"name": "Bogura Misti Doi Shop", "cuisine": "Desserts", "dish": "Bogura misti doi", "avgCost": 80, "rating": 4.7, "summary": "The town's famous sweet yoghurt"},
+      {"name": "Mahasthangarh Bazar Restaurant", "cuisine": "Bangladeshi", "dish": "Beef tehari", "avgCost": 250, "rating": 4.0, "summary": "Local lunch by the site"}
+    ],
+    "accommodations": [
+      {"name": "Parjatan Motel Bogura", "type": "Hotel", "pricePerNight": 2800, "rating": 4.0, "summary": "Government motel in Bogura town"},
+      {"name": "Mahasthangarh Guesthouse", "type": "Guesthouse", "pricePerNight": 1600, "rating": 3.6, "summary": "Simple rooms near the ruins"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 5.0, "cost": 450, "bestFor": "Comfortable", "note": "Trains to Bogura run through the day."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 5.5, "cost": 700, "bestFor": "Budget travel", "note": "Frequent coaches on the Bangabandhu bridge route."},
+      {"mode": "Rickshaw", "origin": "Bogura town", "durationHours": 0.5, "cost": 100, "bestFor": "Last stretch", "note": "Rickshaws run from the bus stand to the site."}
+    ],
+    "budget": {"transport": 1200, "accommodation": 2200, "food": 900, "activities": 400}
+  },
+  {
+    "id": "paharpur",
+    "name": "Paharpur",
+    "country": "Bangladesh",
+    "region": "Rajshahi",
+    "category": "Heritage",
+    "summary": "Somapura Mahavihara, the largest Buddhist monastery in South Asia.",
+    "description": "Paharpur's vast ruined monastery was built in the 8th century and is a UNESCO World Heritage site. The central stupa and rows of monk cells are best seen in the soft light of early morning.",
+    "highlights": [
+      "Central stupa and monastery ruins",
+      "UNESCO World Heritage site",
+      "Site museum with stone carvings",
+      "Village walk around the site"
+    ],
+    "tags": ["UNESCO", "Buddhist", "History", "Archaeology"],
+    "rating": 4.6,
+    "reviews": 590,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "temple_buddhist",
+    "latitude": 25.0310,
+    "longitude": 88.9770,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Somapura Mahavihara", "category": "Heritage", "distanceKm": 0.3, "latitude": 25.0310, "longitude": 88.9770, "summary": "Great monastery and central stupa"},
+      {"name": "Paharpur Museum", "category": "Museum", "distanceKm": 0.4, "latitude": 25.0315, "longitude": 88.9775, "summary": "Sculptures and terracotta from the site"},
+      {"name": "Badalgachhi Bazar", "category": "Market", "distanceKm": 5.0, "latitude": 25.0000, "longitude": 88.9500, "summary": "Local market and tea stalls"}
+    ],
+    "restaurants": [
+      {"name": "Paharpur Bazar Kitchen", "cuisine": "Bangladeshi", "dish": "Rice and fish curry", "avgCost": 200, "rating": 3.9, "summary": "Simple village eatery"},
+      {"name": "Naogaon Sweets", "cuisine": "Desserts", "dish": "Chomchom", "avgCost": 90, "rating": 4.2, "summary": "Sweet shop on the main road"}
+    ],
+    "accommodations": [
+      {"name": "Paharpur Rest House", "type": "Guesthouse", "pricePerNight": 1800, "rating": 3.8, "summary": "Government rest house near the ruins"},
+      {"name": "Parjatan Motel Bogura", "type": "Hotel", "pricePerNight": 2800, "rating": 4.0, "summary": "Stay in Bogura and day trip"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 7.0, "cost": 800, "bestFor": "Budget travel", "note": "Coach to Naogaon, then a local bus to Paharpur."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 6.0, "cost": 500, "bestFor": "Comfortable", "note": "Train to Santahar then a bus to Paharpur."},
+      {"mode": "CNG", "origin": "Naogaon", "durationHours": 1.0, "cost": 400, "bestFor": "Last stretch", "note": "Agree the fare for the round trip."}
+    ],
+    "budget": {"transport": 1400, "accommodation": 2200, "food": 900, "activities": 500}
+  },
+  {
+    "id": "chalan-beel",
+    "name": "Chalan Beel",
+    "country": "Bangladesh",
+    "region": "Rajshahi",
+    "category": "Nature",
+    "summary": "A vast seasonal wetland that becomes an inland sea in the monsoon.",
+    "description": "Chalan Beel fills with water each monsoon, turning fields into a shallow lake full of fish, birds and boat traffic. In winter it drains to green grazing land — visit in August for the water.",
+    "highlights": [
+      "Monsoon boat rides across the beel",
+      "Winter birdwatching",
+      "Fisher village life",
+      "Sunset over open water"
+    ],
+    "tags": ["Wetland", "Boats", "Birdwatching", "Monsoon"],
+    "rating": 4.2,
+    "reviews": 380,
+    "bestSeason": "July - October",
+    "priceLevel": 1,
+    "gradientIndex": 7,
+    "icon": "water",
+    "latitude": 24.7833,
+    "longitude": 88.7667,
+    "photo": "lake",
+    "attractions": [
+      {"name": "Beel Boat Route", "category": "Nature", "distanceKm": 1.0, "latitude": 24.7850, "longitude": 88.7680, "summary": "Wooden boats through the flooded fields"},
+      {"name": "Singra Riverside", "category": "Nature", "distanceKm": 8.0, "latitude": 24.8000, "longitude": 88.7500, "summary": "Village jetty and sunset views"},
+      {"name": "Winter Bird Flats", "category": "Wildlife", "distanceKm": 5.0, "latitude": 24.7700, "longitude": 88.7800, "summary": "Waterbird flocks in December and January"}
+    ],
+    "restaurants": [
+      {"name": "Beel Fish Kitchen", "cuisine": "Bangladeshi", "dish": "Fresh beel fish curry", "avgCost": 250, "rating": 4.1, "summary": "Village kitchen beside the water"},
+      {"name": "Singra Bazar Sweets", "cuisine": "Desserts", "dish": "Rasgulla", "avgCost": 80, "rating": 4.0, "summary": "Local sweet shop"}
+    ],
+    "accommodations": [
+      {"name": "Beel Guesthouse", "type": "Guesthouse", "pricePerNight": 1500, "rating": 3.5, "summary": "Basic rooms on the bank"},
+      {"name": "Hotel Mukta", "type": "Hotel", "pricePerNight": 3000, "rating": 4.0, "summary": "Comfortable base in Rajshahi"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 5.0, "cost": 450, "bestFor": "Comfortable", "note": "Train to Natore or Rajshahi, then a local bus."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 6.0, "cost": 700, "bestFor": "Budget travel", "note": "Ask for Singra on the Natore road."},
+      {"mode": "Boat", "origin": "Singra ghat", "durationHours": 2.0, "cost": 500, "bestFor": "Seeing the beel", "note": "Hire a small boat and agree the route."}
+    ],
+    "budget": {"transport": 1300, "accommodation": 2200, "food": 900, "activities": 600}
+  },
+  {
+    "id": "tajhat-palace",
+    "name": "Tajhat Palace",
+    "country": "Bangladesh",
+    "region": "Rangpur",
+    "category": "Heritage",
+    "summary": "A red-brick rajbarI with marble stairs and a small museum.",
+    "description": "Tajhat Palace was built by the Maharaja of Rangpur and now houses a museum of manuscripts and sculptures. The lawns and grand staircase make it the town's most photogenic spot.",
+    "highlights": [
+      "Red-brick palace facade",
+      "Marble staircase and museum",
+      "Quiet palace lawns",
+      "Rangpur town street food"
+    ],
+    "tags": ["Palace", "Museum", "History", "Photography"],
+    "rating": 4.3,
+    "reviews": 520,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "castle",
+    "latitude": 25.7500,
+    "longitude": 89.2500,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Tajhat Museum", "category": "Museum", "distanceKm": 0.1, "latitude": 25.7500, "longitude": 89.2500, "summary": "Manuscripts and sculpture inside the palace"},
+      {"name": "Carmichael College", "category": "Heritage", "distanceKm": 5.0, "latitude": 25.7600, "longitude": 89.2400, "summary": "Colonial-era campus with old buildings"},
+      {"name": "Rangpur Town Market", "category": "Market", "distanceKm": 4.0, "latitude": 25.7550, "longitude": 89.2450, "summary": "Busy bazaar for local snacks"}
+    ],
+    "restaurants": [
+      {"name": "Rangpur Biryani House", "cuisine": "Bangladeshi", "dish": "Mutton biryani", "avgCost": 250, "rating": 4.1, "summary": "Local favourite near the palace"},
+      {"name": "Tajhat Cafe", "cuisine": "Snacks", "dish": "Tea and shingara", "avgCost": 80, "rating": 4.0, "summary": "Snacks by the palace gate"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Northway", "type": "Hotel", "pricePerNight": 2800, "rating": 4.0, "summary": "Central Rangpur hotel"},
+      {"name": "Tajhat Guesthouse", "type": "Guesthouse", "pricePerNight": 1600, "rating": 3.7, "summary": "Simple rooms near the palace"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 8.0, "cost": 600, "bestFor": "Scenic comfort", "note": "Night trains run to Rangpur."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 8.0, "cost": 900, "bestFor": "Budget travel", "note": "Overnight coaches arrive in the morning."},
+      {"mode": "Flight + car", "origin": "Dhaka to Saidpur", "durationHours": 4.0, "cost": 5000, "bestFor": "Saving time", "note": "Fly to Saidpur then drive 45 minutes."}
+    ],
+    "budget": {"transport": 1400, "accommodation": 2200, "food": 900, "activities": 400}
+  },
+  {
+    "id": "kantanagar-temple",
+    "name": "Kantanagar Temple",
+    "country": "Bangladesh",
+    "region": "Rangpur",
+    "category": "Heritage",
+    "summary": "A terracotta temple whose walls are covered in carved stories.",
+    "description": "Kantanagar Temple near Dinajpur is the most ornate terracotta temple in Bangladesh, with panels depicting Krishna's life. It is a slow drive through rice fields and worth the trip.",
+    "highlights": [
+      "Terracotta panels of Krishna's life",
+      "18th-century brick architecture",
+      "Rice-field drive from Dinajpur",
+      "Quiet temple grounds"
+    ],
+    "tags": ["Temple", "Terracotta", "History", "Architecture"],
+    "rating": 4.6,
+    "reviews": 480,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "temple_buddhist",
+    "latitude": 25.8000,
+    "longitude": 88.7000,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Kantanagar Temple", "category": "Heritage", "distanceKm": 0.1, "latitude": 25.8000, "longitude": 88.7000, "summary": "Terracotta temple with carved panels"},
+      {"name": "Dinajpur Rajbari", "category": "Heritage", "distanceKm": 22.0, "latitude": 25.6300, "longitude": 88.6400, "summary": "Old palace grounds in Dinajpur town"},
+      {"name": "Ramsagar", "category": "Lake", "distanceKm": 25.0, "latitude": 25.5500, "longitude": 88.6300, "summary": "Large historic pond with a pavilion"}
+    ],
+    "restaurants": [
+      {"name": "Dinajpur Biryani House", "cuisine": "Bangladeshi", "dish": "Chicken biryani", "avgCost": 250, "rating": 4.0, "summary": "Lunch in town after the temple"},
+      {"name": "Kantanagar Tea Stall", "cuisine": "Snacks", "dish": "Tea and biscuits", "avgCost": 60, "rating": 3.9, "summary": "Simple stall at the temple gate"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Refat", "type": "Hotel", "pricePerNight": 2600, "rating": 4.0, "summary": "Comfortable hotel in Dinajpur"},
+      {"name": "Kantanagar Guesthouse", "type": "Guesthouse", "pricePerNight": 1500, "rating": 3.6, "summary": "Basic rooms in the village"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 9.0, "cost": 650, "bestFor": "Scenic comfort", "note": "Night train to Dinajpur, then a bus."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 9.0, "cost": 1000, "bestFor": "Budget travel", "note": "Overnight coach to Dinajpur."},
+      {"mode": "CNG", "origin": "Dinajpur", "durationHours": 1.0, "cost": 500, "bestFor": "Last stretch", "note": "Agree the fare for the return trip."}
+    ],
+    "budget": {"transport": 1400, "accommodation": 2200, "food": 900, "activities": 400}
+  },
+  {
+    "id": "ramsagar",
+    "name": "Ramsagar",
+    "country": "Bangladesh",
+    "region": "Rangpur",
+    "category": "Nature",
+    "summary": "A huge 18th-century pond with a pavilion on its bank.",
+    "description": "Ramsagar was dug as a water reservoir in the 1750s and is now a peaceful spot with a small pavilion and lots of birds. It pairs naturally with Kantanagar Temple nearby.",
+    "highlights": [
+      "Wide historic pond and pavilion",
+      "Migratory birds in winter",
+      "Shaded bank for a picnic",
+      "Nearby terracotta temple"
+    ],
+    "tags": ["Lake", "History", "Picnic", "Birdwatching"],
+    "rating": 4.1,
+    "reviews": 340,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 7,
+    "icon": "park",
+    "latitude": 25.5500,
+    "longitude": 88.6300,
+    "photo": "lake",
+    "attractions": [
+      {"name": "Ramsagar Pavilion", "category": "Heritage", "distanceKm": 0.2, "latitude": 25.5500, "longitude": 88.6300, "summary": "Small historic pavilion on the bank"},
+      {"name": "Kantanagar Temple", "category": "Heritage", "distanceKm": 25.0, "latitude": 25.8000, "longitude": 88.7000, "summary": "Terracotta temple with carved panels"},
+      {"name": "Dinajpur Rajbari", "category": "Heritage", "distanceKm": 10.0, "latitude": 25.6300, "longitude": 88.6400, "summary": "Old palace grounds in town"}
+    ],
+    "restaurants": [
+      {"name": "Ramsagar Tea House", "cuisine": "Snacks", "dish": "Tea and samosa", "avgCost": 80, "rating": 3.9, "summary": "Snacks by the pond"},
+      {"name": "Dinajpur Biryani House", "cuisine": "Bangladeshi", "dish": "Chicken biryani", "avgCost": 250, "rating": 4.0, "summary": "Proper lunch in town"}
+    ],
+    "accommodations": [
+      {"name": "Hotel Refat", "type": "Hotel", "pricePerNight": 2600, "rating": 4.0, "summary": "Comfortable hotel in Dinajpur"},
+      {"name": "Ramsagar Guesthouse", "type": "Guesthouse", "pricePerNight": 1500, "rating": 3.6, "summary": "Simple rooms near the pond"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 9.0, "cost": 650, "bestFor": "Scenic comfort", "note": "Night train to Dinajpur, then a short bus."},
+      {"mode": "Bus", "origin": "Dhaka (Gabtoli)", "durationHours": 9.0, "cost": 1000, "bestFor": "Budget travel", "note": "Overnight coach to Dinajpur."},
+      {"mode": "CNG", "origin": "Dinajpur", "durationHours": 0.5, "cost": 250, "bestFor": "Last stretch", "note": "Rickshaws and CNGs run from town."}
+    ],
+    "budget": {"transport": 1300, "accommodation": 2000, "food": 900, "activities": 400}
+  },
+  {
+    "id": "birishiri",
+    "name": "Birishiri",
+    "country": "Bangladesh",
+    "region": "Mymensingh",
+    "category": "Nature",
+    "summary": "Cerulean water below the Garo hills, a quiet corner of Mymensingh.",
+    "description": "Birishiri is known for the blue-green China Clay Lake and the Garo hills that rise behind it. It is remote, calm and best visited on a clear winter day.",
+    "highlights": [
+      "China Clay Lake colour",
+      "Garo hill views",
+      "Garo village culture",
+      "Riverside walks"
+    ],
+    "tags": ["Lake", "Hills", "Indigenous culture", "Offbeat"],
+    "rating": 4.5,
+    "reviews": 450,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 7,
+    "icon": "landscape",
+    "latitude": 25.1333,
+    "longitude": 90.6000,
+    "photo": "lake",
+    "attractions": [
+      {"name": "China Clay Lake", "category": "Lake", "distanceKm": 1.0, "latitude": 25.1350, "longitude": 90.6020, "summary": "Blue-green water at the foot of the hills"},
+      {"name": "Garo Hills Viewpoint", "category": "Hill", "distanceKm": 3.0, "latitude": 25.1400, "longitude": 90.6100, "summary": "Border hills above the lake"},
+      {"name": "Susong Durgapur", "category": "Village", "distanceKm": 2.0, "latitude": 25.1300, "longitude": 90.5950, "summary": "Garo village with handicraft stalls"}
+    ],
+    "restaurants": [
+      {"name": "Birishiri Bazar Kitchen", "cuisine": "Bangladeshi", "dish": "River fish curry", "avgCost": 250, "rating": 4.0, "summary": "Local lunch near the lake"},
+      {"name": "Garo Home Kitchen", "cuisine": "Indigenous", "dish": "Bamboo chicken", "avgCost": 300, "rating": 4.3, "summary": "Home-cooked Garo meal"}
+    ],
+    "accommodations": [
+      {"name": "Birishiri Rest House", "type": "Guesthouse", "pricePerNight": 1500, "rating": 3.6, "summary": "Basic rooms near the lake"},
+      {"name": "Mymensingh City Hotel", "type": "Hotel", "pricePerNight": 2800, "rating": 4.0, "summary": "Comfortable base in the city"}
+    ],
+    "transport": [
+      {"mode": "Bus", "origin": "Dhaka (Mohakhali)", "durationHours": 6.0, "cost": 600, "bestFor": "Budget travel", "note": "Bus to Mymensingh, then a local bus to Birishiri."},
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 4.0, "cost": 350, "bestFor": "Comfortable", "note": "Train to Mymensingh then a 2 hour bus."},
+      {"mode": "CNG", "origin": "Netrokona", "durationHours": 1.5, "cost": 600, "bestFor": "Last stretch", "note": "Agree the fare for the round trip."}
+    ],
+    "budget": {"transport": 1300, "accommodation": 2000, "food": 900, "activities": 600}
+  },
+  {
+    "id": "shashi-lodge",
+    "name": "Shashi Lodge",
+    "country": "Bangladesh",
+    "region": "Mymensingh",
+    "category": "Heritage",
+    "summary": "A colonial-era palace with mirrored halls on the Brahmaputra.",
+    "description": "Shashi Lodge was the palace of the Maharaja of Mymensingh, with a grand durbar hall and riverside gardens. It is a short walk from the Brahmaputra and the town's old quarters.",
+    "highlights": [
+      "Mirrored durbar hall",
+      "Colonial palace architecture",
+      "Brahmaputra riverside walk",
+      "Mymensingh town heritage lanes"
+    ],
+    "tags": ["Palace", "Colonial", "History", "Riverside"],
+    "rating": 4.4,
+    "reviews": 390,
+    "bestSeason": "November - February",
+    "priceLevel": 1,
+    "gradientIndex": 6,
+    "icon": "castle",
+    "latitude": 24.7500,
+    "longitude": 90.4000,
+    "photo": "heritage",
+    "attractions": [
+      {"name": "Mymensingh Rajbari", "category": "Heritage", "distanceKm": 0.5, "latitude": 24.7510, "longitude": 90.4010, "summary": "Old royal palace grounds"},
+      {"name": "Brahmaputra Riverfront", "category": "Nature", "distanceKm": 0.8, "latitude": 24.7450, "longitude": 90.4050, "summary": "River ghats and evening walks"},
+      {"name": "Bangladesh Agricultural University", "category": "Nature", "distanceKm": 3.0, "latitude": 24.7200, "longitude": 90.4200, "summary": "Leafy campus with a riverside edge"}
+    ],
+    "restaurants": [
+      {"name": "Mymensingh Biryani House", "cuisine": "Bangladeshi", "dish": "Mutton biryani", "avgCost": 250, "rating": 4.1, "summary": "Local lunch near the lodge"},
+      {"name": "Brahmaputra Cafe", "cuisine": "Snacks", "dish": "Tea and cakes", "avgCost": 120, "rating": 4.0, "summary": "Riverside cafe for a break"}
+    ],
+    "accommodations": [
+      {"name": "Mymensingh City Hotel", "type": "Hotel", "pricePerNight": 2800, "rating": 4.0, "summary": "Central hotel with river access"},
+      {"name": "Shashi Lodge Guesthouse", "type": "Guesthouse", "pricePerNight": 1600, "rating": 3.7, "summary": "Simple rooms near the palace"}
+    ],
+    "transport": [
+      {"mode": "Train", "origin": "Dhaka (Kamalapur)", "durationHours": 4.0, "cost": 350, "bestFor": "Comfortable", "note": "Trains run to Mymensingh through the day."},
+      {"mode": "Bus", "origin": "Dhaka (Mohakhali)", "durationHours": 4.0, "cost": 500, "bestFor": "Frequent departures", "note": "Coaches leave every half hour."},
+      {"mode": "Rickshaw", "origin": "Mymensingh town", "durationHours": 0.3, "cost": 80, "bestFor": "Last stretch", "note": "A short ride from the bus stand."}
+    ],
+    "budget": {"transport": 1100, "accommodation": 2200, "food": 900, "activities": 400}
+  }
+]

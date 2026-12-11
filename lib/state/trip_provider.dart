@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import '../data/models/activity.dart';
 import '../data/models/trip.dart';
+import '../data/services/api_client.dart';
 import '../data/services/trip_repository.dart';
 
 class TripProvider extends ChangeNotifier {
@@ -11,9 +12,11 @@ class TripProvider extends ChangeNotifier {
   List<Trip> _trips = [];
   String? _email;
   bool _loading = false;
+  String? _error;
 
   bool get loading => _loading;
   bool get isEmpty => _trips.isEmpty;
+  String? get error => _error;
   String? get userEmail => _email;
 
   List<Trip> get trips {
@@ -46,75 +49,189 @@ class TripProvider extends ChangeNotifier {
     if (email == null) {
       _trips = [];
       _loading = false;
+      _error = null;
       notifyListeners();
       return;
     }
 
+    await refresh();
+  }
+
+  Future<void> refresh() async {
     _loading = true;
+    _error = null;
     notifyListeners();
-    final loaded = await _repository.load(email);
-    if (_email != email) return;
-    _trips = loaded;
-    _loading = false;
-    notifyListeners();
+
+    try {
+      _trips = await _repository.load();
+    } on ApiException catch (error) {
+      _error = error.message;
+    } catch (_) {
+      _error = 'Your trips could not be loaded.';
+    } finally {
+      _loading = false;
+      notifyListeners();
+    }
   }
 
-  Future<Trip> addTrip(Trip trip) async {
-    _trips = [..._trips, trip];
-    notifyListeners();
-    await _persist();
-    return trip;
+  Future<bool> addTrip(Trip trip) async {
+    return _mutate(() async {
+      final created = await _repository.create(trip);
+      _trips = [..._trips, created];
+    });
   }
 
-  Future<void> updateTrip(Trip trip) async {
+  Future<bool> updateTrip(Trip trip) async {
+    return _mutate(() async {
+      final updated = await _repository.update(trip);
+      _trips = [
+        for (final existing in _trips)
+          if (existing.id == updated.id) updated else existing,
+      ];
+    });
+  }
+
+  Future<bool> deleteTrip(String id) async {
+    return _mutate(() async {
+      await _repository.delete(id);
+      _trips = _trips.where((trip) => trip.id != id).toList();
+    });
+  }
+
+  Future<bool> setStatus(String tripId, String status) async {
+    final trip = byId(tripId);
+    if (trip == null) return false;
+    return _mutate(() async {
+      final updated = await _repository.update(trip.copyWith(status: status));
+      _replaceTrip(updated);
+    });
+  }
+
+  Future<bool> updateChecklist(
+    String tripId,
+    List<ChecklistItem> checklist,
+  ) async {
+    final trip = byId(tripId);
+    if (trip == null) return false;
+    return _mutate(() async {
+      final updated = await _repository.update(
+        trip.copyWith(checklist: checklist),
+      );
+      _replaceTrip(updated);
+    });
+  }
+
+  Future<bool> updateJournal(String tripId, List<JournalEntry> journal) async {
+    final trip = byId(tripId);
+    if (trip == null) return false;
+    return _mutate(() async {
+      final updated = await _repository.update(
+        trip.copyWith(journal: journal),
+      );
+      _replaceTrip(updated);
+    });
+  }
+
+  Future<bool> addJournalEntry(String tripId, JournalEntry entry) async {
+    final trip = byId(tripId);
+    if (trip == null) return false;
+    return updateJournal(tripId, [...trip.journal, entry]);
+  }
+
+  Future<bool> updateJournalEntry(String tripId, JournalEntry entry) async {
+    final trip = byId(tripId);
+    if (trip == null) return false;
+    return updateJournal(tripId, [
+      for (final existing in trip.journal)
+        if (existing.id == entry.id) entry else existing,
+    ]);
+  }
+
+  Future<bool> deleteJournalEntry(String tripId, String entryId) async {
+    final trip = byId(tripId);
+    if (trip == null) return false;
+    return updateJournal(
+      tripId,
+      trip.journal.where((entry) => entry.id != entryId).toList(),
+    );
+  }
+
+  Future<bool> generateItinerary(String tripId) async {
+    return _mutate(() async {
+      final updated = await _repository.generateItinerary(tripId);
+      _replaceTrip(updated);
+    });
+  }
+
+  Future<bool> addActivity(String tripId, Activity activity) async {
+    return _mutate(() async {
+      final created = await _repository.addActivity(tripId, activity);
+      final trip = byId(tripId);
+      if (trip != null) {
+        _replaceActivities(trip, [...trip.activities, created]);
+      }
+    });
+  }
+
+  Future<bool> updateActivity(String tripId, Activity activity) async {
+    return _mutate(() async {
+      final updated = await _repository.updateActivity(tripId, activity);
+      final trip = byId(tripId);
+      if (trip != null) {
+        _replaceActivities(trip, [
+          for (final existing in trip.activities)
+            if (existing.id == updated.id) updated else existing,
+        ]);
+      }
+    });
+  }
+
+  Future<bool> deleteActivity(String tripId, String activityId) async {
+    return _mutate(() async {
+      await _repository.deleteActivity(tripId, activityId);
+      final trip = byId(tripId);
+      if (trip != null) {
+        _replaceActivities(
+          trip,
+          trip.activities
+              .where((activity) => activity.id != activityId)
+              .toList(),
+        );
+      }
+    });
+  }
+
+  void _replaceTrip(Trip trip) {
     _trips = [
       for (final existing in _trips)
         if (existing.id == trip.id) trip else existing,
     ];
-    notifyListeners();
-    await _persist();
   }
 
-  Future<void> deleteTrip(String id) async {
-    _trips = _trips.where((trip) => trip.id != id).toList();
-    notifyListeners();
-    await _persist();
+  void _replaceActivities(Trip trip, List<Activity> activities) {
+    _trips = [
+      for (final existing in _trips)
+        if (existing.id == trip.id)
+          existing.copyWith(activities: activities)
+        else
+          existing,
+    ];
   }
 
-  Future<void> addActivity(String tripId, Activity activity) async {
-    final trip = byId(tripId);
-    if (trip == null) return;
-    await updateTrip(trip.copyWith(activities: [...trip.activities, activity]));
-  }
-
-  Future<void> updateActivity(String tripId, Activity activity) async {
-    final trip = byId(tripId);
-    if (trip == null) return;
-    await updateTrip(
-      trip.copyWith(
-        activities: [
-          for (final existing in trip.activities)
-            if (existing.id == activity.id) activity else existing,
-        ],
-      ),
-    );
-  }
-
-  Future<void> deleteActivity(String tripId, String activityId) async {
-    final trip = byId(tripId);
-    if (trip == null) return;
-    await updateTrip(
-      trip.copyWith(
-        activities: trip.activities
-            .where((activity) => activity.id != activityId)
-            .toList(),
-      ),
-    );
-  }
-
-  Future<void> _persist() async {
-    final email = _email;
-    if (email == null) return;
-    await _repository.save(email, _trips);
+  Future<bool> _mutate(Future<void> Function() action) async {
+    _error = null;
+    try {
+      await action();
+      notifyListeners();
+      return true;
+    } on ApiException catch (error) {
+      _error = error.message;
+      notifyListeners();
+      return false;
+    } catch (_) {
+      _error = 'Something went wrong. Please try again.';
+      notifyListeners();
+      return false;
+    }
   }
 }

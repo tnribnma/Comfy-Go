@@ -144,13 +144,22 @@ class _ActivityFormScreenState extends State<ActivityFormScreen> {
       notes: _notesController.text.trim(),
     );
 
-    if (_isEditing) {
-      await provider.updateActivity(widget.tripId, activity);
-    } else {
-      await provider.addActivity(widget.tripId, activity);
-    }
+    final saved = _isEditing
+        ? await provider.updateActivity(widget.tripId, activity)
+        : await provider.addActivity(widget.tripId, activity);
 
     if (!mounted) return;
+    setState(() => _saving = false);
+
+    if (!saved) {
+      showAppSnackBar(
+        context,
+        provider.error ?? 'Could not save this activity. Please try again.',
+        isError: true,
+      );
+      return;
+    }
+
     showAppSnackBar(
       context,
       _isEditing ? 'Activity updated' : 'Added to your itinerary',

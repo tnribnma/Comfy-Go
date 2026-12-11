@@ -92,13 +92,22 @@ class _ExpenseFormScreenState extends State<ExpenseFormScreen> {
       notes: _notesController.text.trim(),
     );
 
-    if (_isEditing) {
-      await provider.updateExpense(expense);
-    } else {
-      await provider.addExpense(expense);
-    }
+    final saved = _isEditing
+        ? await provider.updateExpense(expense)
+        : await provider.addExpense(expense);
 
     if (!mounted) return;
+    setState(() => _saving = false);
+
+    if (!saved) {
+      showAppSnackBar(
+        context,
+        provider.error ?? 'Could not save this expense. Please try again.',
+        isError: true,
+      );
+      return;
+    }
+
     showAppSnackBar(context, _isEditing ? 'Expense updated' : 'Expense added');
     Navigator.of(context).pop();
   }

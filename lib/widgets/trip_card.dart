@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../core/assets/destination_photos.dart';
 import '../core/theme/app_spacing.dart';
 import '../core/utils/formatters.dart';
 import '../data/models/destination.dart';
@@ -34,21 +35,15 @@ class TripCard extends StatelessWidget {
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Container(
-                width: 46,
-                height: 46,
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
+              ClipRRect(
+                borderRadius: BorderRadius.circular(AppRadius.sm + 4),
+                child: SizedBox(
+                  width: 52,
+                  height: 52,
+                  child: DestinationPhoto(
+                    photo: trip.destinationId,
                     colors: gradient,
                   ),
-                  borderRadius: BorderRadius.circular(AppRadius.sm + 2),
-                ),
-                child: const Icon(
-                  Icons.luggage_outlined,
-                  color: Colors.white,
-                  size: 22,
                 ),
               ),
               const SizedBox(width: AppSpacing.md),
@@ -182,14 +177,20 @@ class _StatusPill extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
 
-    final (String label, Color bg, Color fg) = trip.isOngoing
+    final (String label, Color bg, Color fg) = trip.isCompleted
+        ? ('Completed', scheme.surfaceContainerHigh, scheme.onSurfaceVariant)
+        : trip.isTravelling
+        ? (
+            'Travelling now',
+            scheme.secondaryContainer,
+            scheme.onSecondaryContainer,
+          )
+        : trip.isOngoing
         ? (
             'Happening now',
             scheme.secondaryContainer,
             scheme.onSecondaryContainer,
           )
-        : trip.isPast
-        ? ('Completed', scheme.surfaceContainerHigh, scheme.onSurfaceVariant)
         : (
             Formatters.countdown(trip.startDate),
             scheme.primaryContainer,

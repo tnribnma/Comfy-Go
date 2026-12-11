@@ -17,9 +17,11 @@ class AppRoutes {
   static const String tripDetails = '/trips/details';
   static const String activityForm = '/trips/activity';
   static const String expenseForm = '/trips/expense';
+  static const String journalEntry = '/trips/journal';
   static const String savedPlaces = '/saved';
 
   static const String editProfile = '/profile/edit';
+  static const String changePassword = '/profile/change-password';
 }
 
 class DestinationDetailsArgs {
@@ -53,4 +55,11 @@ class ExpenseFormArgs {
 
   final String tripId;
   final Expense? expense;
+}
+
+class JournalEntryArgs {
+  const JournalEntryArgs({required this.tripId, this.entry});
+
+  final String tripId;
+  final JournalEntry? entry;
 }

@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
 import 'core/routes/app_routes.dart';
 import 'core/theme/app_theme.dart';
+import 'data/services/api_client.dart';
 import 'data/services/auth_service.dart';
 import 'data/services/destination_repository.dart';
 import 'data/services/expense_repository.dart';
@@ -14,10 +17,12 @@ import 'screens/explore/destination_details_screen.dart';
 import 'screens/explore/destination_search_screen.dart';
 import 'screens/explore/saved_places_screen.dart';
 import 'screens/home_screen.dart';
+import 'screens/profile/change_password_screen.dart';
 import 'screens/profile/edit_profile_screen.dart';
 import 'screens/splash_screen.dart';
 import 'screens/trips/activity_form_screen.dart';
 import 'screens/trips/expense_form_screen.dart';
+import 'screens/trips/journal_entry_screen.dart';
 import 'screens/trips/trip_details_screen.dart';
 import 'screens/trips/trip_form_screen.dart';
 import 'state/auth_provider.dart';
@@ -28,27 +33,43 @@ import 'state/favorites_provider.dart';
 import 'state/trip_provider.dart';
 import 'widgets/empty_state.dart';
 
-class ComfyGoApp extends StatelessWidget {
-  const ComfyGoApp({super.key, required this.preferences});
+class ComfyGoApp extends StatefulWidget {
+  const ComfyGoApp({
+    super.key,
+    required this.preferences,
+    this.httpClient,
+  });
 
   final SharedPreferences preferences;
+
+  final http.Client? httpClient;
+
+  @override
+  State<ComfyGoApp> createState() => _ComfyGoAppState();
+}
+
+class _ComfyGoAppState extends State<ComfyGoApp> {
+  late final ApiClient _api = ApiClient(
+    preferences: widget.preferences,
+    httpClient: widget.httpClient,
+  );
 
   @override
   Widget build(BuildContext context) {
     return MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => SettingsProvider(preferences)),
         ChangeNotifierProvider(
-          create: (_) => AuthProvider(AuthService(preferences)),
+          create: (_) => SettingsProvider(widget.preferences),
         ),
+        ChangeNotifierProvider(create: (_) => AuthProvider(AuthService(_api))),
         ChangeNotifierProvider(
-          create: (_) => DestinationProvider(const DestinationRepository()),
+          create: (_) =>
+              DestinationProvider(DestinationRepository(_api))..load(),
         ),
         ChangeNotifierProxyProvider<AuthProvider, TripProvider>(
-          create: (_) => TripProvider(TripRepository(preferences)),
+          create: (_) => TripProvider(TripRepository(_api)),
           update: (_, auth, previous) {
-            final provider =
-                previous ?? TripProvider(TripRepository(preferences));
+            final provider = previous ?? TripProvider(TripRepository(_api));
             final email = auth.user?.email;
             if (provider.userEmail != email) {
               Future.microtask(() => provider.syncUser(email));
@@ -57,10 +78,10 @@ class ComfyGoApp extends StatelessWidget {
           },
         ),
         ChangeNotifierProxyProvider<AuthProvider, FavoritesProvider>(
-          create: (_) => FavoritesProvider(FavoriteRepository(preferences)),
+          create: (_) => FavoritesProvider(FavoriteRepository(_api)),
           update: (_, auth, previous) {
             final provider =
-                previous ?? FavoritesProvider(FavoriteRepository(preferences));
+                previous ?? FavoritesProvider(FavoriteRepository(_api));
             final email = auth.user?.email;
             if (provider.userEmail != email) {
               Future.microtask(() => provider.syncUser(email));
@@ -69,10 +90,10 @@ class ComfyGoApp extends StatelessWidget {
           },
         ),
         ChangeNotifierProxyProvider<AuthProvider, ExpenseProvider>(
-          create: (_) => ExpenseProvider(ExpenseRepository(preferences)),
+          create: (_) => ExpenseProvider(ExpenseRepository(_api)),
           update: (_, auth, previous) {
             final provider =
-                previous ?? ExpenseProvider(ExpenseRepository(preferences));
+                previous ?? ExpenseProvider(ExpenseRepository(_api));
             final email = auth.user?.email;
             if (provider.userEmail != email) {
               Future.microtask(() => provider.syncUser(email));
@@ -155,10 +176,20 @@ class _ComfyGoMaterialApp extends StatelessWidget {
           tripId: arguments.tripId,
           expense: arguments.expense,
         );
+      case AppRoutes.journalEntry:
+        if (arguments is! JournalEntryArgs) {
+          return _notFoundRoute(settings);
+        }
+        page = JournalEntryScreen(
+          tripId: arguments.tripId,
+          entry: arguments.entry,
+        );
       case AppRoutes.savedPlaces:
         page = const SavedPlacesScreen();
       case AppRoutes.editProfile:
         page = const EditProfileScreen();
+      case AppRoutes.changePassword:
+        page = const ChangePasswordScreen();
       default:
         return _notFoundRoute(settings);
     }

@@ -24,7 +24,7 @@ class _HomeScreenState extends State<HomeScreen> {
       body: IndexedStack(
         index: _index,
         children: [
-          ExploreScreen(onOpenProfile: () => _selectTab(3)),
+          ExploreScreen(onOpenProfile: () => _selectTab(2)),
           const TripsScreen(),
           const ProfileScreen(),
           const SettingsScreen(),

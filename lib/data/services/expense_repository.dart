@@ -1,34 +1,51 @@
-import 'dart:convert';
-import 'package:shared_preferences/shared_preferences.dart';
 import '../models/expense.dart';
+import 'api_client.dart';
 
 class ExpenseRepository {
-  ExpenseRepository(this._prefs);
+  ExpenseRepository(this._api);
 
-  final SharedPreferences _prefs;
+  final ApiClient _api;
 
-  static const String _keyPrefix = 'comfygo.expenses.';
-
-  String _keyFor(String email) => '$_keyPrefix${email.trim().toLowerCase()}';
-
-  Future<List<Expense>> load(String email) async {
-    final raw = _prefs.getString(_keyFor(email));
-    if (raw == null || raw.isEmpty) return [];
-
-    try {
-      final decoded = jsonDecode(raw);
-      if (decoded is! List) return [];
-      return decoded
-          .whereType<Map<String, dynamic>>()
-          .map(Expense.fromJson)
-          .toList();
-    } on FormatException {
-      return [];
-    }
+  Future<List<Expense>> load() async {
+    final json = await _api.get('/api/expenses');
+    if (json is! List) return [];
+    return json
+        .whereType<Map<String, dynamic>>()
+        .map(Expense.fromJson)
+        .toList();
   }
 
-  Future<void> save(String email, List<Expense> expenses) async {
-    final payload = jsonEncode(expenses.map((e) => e.toJson()).toList());
-    await _prefs.setString(_keyFor(email), payload);
+  Future<Expense> create(Expense expense) async {
+    final json = await _api.post('/api/expenses', body: _body(expense));
+    return _read(json);
+  }
+
+  Future<Expense> update(Expense expense) async {
+    final json = await _api.patch(
+      '/api/expenses/${expense.id}',
+      body: _body(expense),
+    );
+    return _read(json);
+  }
+
+  Future<void> delete(String expenseId) async {
+    await _api.delete('/api/expenses/$expenseId');
+  }
+
+  Map<String, dynamic> _body(Expense expense) => {
+    'id': expense.id,
+    'tripId': expense.tripId,
+    'title': expense.title,
+    'amount': expense.amount,
+    'date': expense.date.toIso8601String(),
+    'category': expense.category,
+    'notes': expense.notes,
+  };
+
+  Expense _read(dynamic json) {
+    if (json is! Map<String, dynamic>) {
+      throw ApiException('The server sent an unexpected expense response.');
+    }
+    return Expense.fromJson(json);
   }
 }

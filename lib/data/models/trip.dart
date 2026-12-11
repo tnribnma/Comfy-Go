@@ -13,6 +13,9 @@ class Trip {
     this.notes = '',
     this.activities = const [],
     this.gradientIndex = 0,
+    this.status = TripStatus.planned,
+    this.checklist = const [],
+    this.journal = const [],
   });
 
   final String id;
@@ -26,6 +29,23 @@ class Trip {
   final String notes;
   final List<Activity> activities;
   final int gradientIndex;
+
+  /// One of [TripStatus.planned], [TripStatus.travelling],
+  /// [TripStatus.completed].
+  final String status;
+  final List<ChecklistItem> checklist;
+
+  /// Dated diary entries written during the trip.
+  final List<JournalEntry> journal;
+
+  List<JournalEntry> get sortedJournal {
+    final list = [...journal];
+    list.sort((a, b) => b.date.compareTo(a.date));
+    return list;
+  }
+
+  bool get isTravelling => status == TripStatus.travelling;
+  bool get isCompleted => status == TripStatus.completed;
 
   String get destinationLabel => '$destinationName, $destinationCountry';
 
@@ -81,6 +101,9 @@ class Trip {
     String? notes,
     List<Activity>? activities,
     int? gradientIndex,
+    String? status,
+    List<ChecklistItem>? checklist,
+    List<JournalEntry>? journal,
   }) {
     return Trip(
       id: id ?? this.id,
@@ -94,6 +117,9 @@ class Trip {
       notes: notes ?? this.notes,
       activities: activities ?? this.activities,
       gradientIndex: gradientIndex ?? this.gradientIndex,
+      status: status ?? this.status,
+      checklist: checklist ?? this.checklist,
+      journal: journal ?? this.journal,
     );
   }
 
@@ -108,11 +134,16 @@ class Trip {
     'createdAt': createdAt.toIso8601String(),
     'notes': notes,
     'gradientIndex': gradientIndex,
+    'status': status,
+    'checklist': checklist.map((item) => item.toJson()).toList(),
+    'journal': journal.map((entry) => entry.toJson()).toList(),
     'activities': activities.map((a) => a.toJson()).toList(),
   };
 
   factory Trip.fromJson(Map<String, dynamic> json) {
     final rawActivities = json['activities'];
+    final rawChecklist = json['checklist'];
+    final rawJournal = json['journal'];
     return Trip(
       id: json['id'] as String? ?? '',
       title: json['title'] as String? ?? 'My trip',
@@ -129,12 +160,107 @@ class Trip {
           DateTime.now(),
       notes: json['notes'] as String? ?? '',
       gradientIndex: (json['gradientIndex'] as num?)?.toInt() ?? 0,
+      status: json['status'] as String? ?? TripStatus.planned,
+      checklist: rawChecklist is List
+          ? rawChecklist
+                .whereType<Map<String, dynamic>>()
+                .map(ChecklistItem.fromJson)
+                .toList()
+          : const [],
+      journal: rawJournal is List
+          ? rawJournal
+                .whereType<Map<String, dynamic>>()
+                .map(JournalEntry.fromJson)
+                .toList()
+          : const [],
       activities: rawActivities is List
           ? rawActivities
                 .whereType<Map<String, dynamic>>()
                 .map(Activity.fromJson)
                 .toList()
           : const [],
+    );
+  }
+}
+
+class TripStatus {
+  TripStatus._();
+
+  static const String planned = 'planned';
+  static const String travelling = 'travelling';
+  static const String completed = 'completed';
+}
+
+class JournalEntry {
+  const JournalEntry({
+    required this.id,
+    required this.date,
+    required this.title,
+    this.body = '',
+  });
+
+  final String id;
+  final DateTime date;
+  final String title;
+  final String body;
+
+  JournalEntry copyWith({
+    String? id,
+    DateTime? date,
+    String? title,
+    String? body,
+  }) {
+    return JournalEntry(
+      id: id ?? this.id,
+      date: date ?? this.date,
+      title: title ?? this.title,
+      body: body ?? this.body,
+    );
+  }
+
+  Map<String, dynamic> toJson() => {
+    'id': id,
+    'date': date.toIso8601String(),
+    'title': title,
+    'body': body,
+  };
+
+  factory JournalEntry.fromJson(Map<String, dynamic> json) {
+    return JournalEntry(
+      id: json['id'] as String? ?? '',
+      date: DateTime.tryParse(json['date'] as String? ?? '') ?? DateTime.now(),
+      title: json['title'] as String? ?? '',
+      body: json['body'] as String? ?? '',
+    );
+  }
+}
+
+class ChecklistItem {
+  const ChecklistItem({
+    required this.id,
+    required this.title,
+    this.done = false,
+  });
+
+  final String id;
+  final String title;
+  final bool done;
+
+  ChecklistItem copyWith({String? id, String? title, bool? done}) {
+    return ChecklistItem(
+      id: id ?? this.id,
+      title: title ?? this.title,
+      done: done ?? this.done,
+    );
+  }
+
+  Map<String, dynamic> toJson() => {'id': id, 'title': title, 'done': done};
+
+  factory ChecklistItem.fromJson(Map<String, dynamic> json) {
+    return ChecklistItem(
+      id: json['id'] as String? ?? '',
+      title: json['title'] as String? ?? '',
+      done: json['done'] as bool? ?? false,
     );
   }
 }
